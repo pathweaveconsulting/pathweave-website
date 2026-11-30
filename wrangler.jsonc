@@ -1,0 +1,11 @@
+// Cloudflare build settings. The site is plain static HTML: no build step.
+// Without this file Cloudflare guesses the framework from _config.yml (Jekyll) and the build fails.
+{
+  "name": "pathweave-website",
+  "compatibility_date": "2026-10-01",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash"
+  },
+  "previews": {}
+}

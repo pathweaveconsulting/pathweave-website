@@ -25,11 +25,11 @@ const HEAD = read('partials/head.html');
 const FOOTER = read('partials/footer.html');
 
 const practices = [
-  ['/businessos/', 'BusinessOS', 'Sales, CRM, data and how the business runs'],
-  ['/peopleos/', 'PeopleOS', 'HR, organisation and people systems'],
-  ['/skillhubos/', 'Skill HubOS', 'Education-to-employment capability'],
-  ['/government-advisory/', 'Government Advisory', 'Policy, incentives and approvals'],
-  ['/manufacturing-advisory/', 'Manufacturing Advisory', 'Plant profit and productivity'],
+  ['/businessos/', 'BusinessOS', 'Strategy, sales, distribution, CRM and data'],
+  ['/peopleos/', 'PeopleOS', 'Recruitment, performance, policies, payroll and compliance'],
+  ['/skillhubos/', 'Skill HubOS', 'Skilling, training and onboarding for your teams'],
+  ['/government-advisory/', 'Government Advisory', 'Subsidies, incentives, licences and approvals'],
+  ['/manufacturing-advisory/', 'Manufacturing Advisory', 'Plant EBITDA, OEE, quality and material costs'],
 ];
 
 function header(urlPath) {
@@ -55,7 +55,7 @@ function header(urlPath) {
         <li>${link('/insights/', 'Insights')}</li>
         <li>${link('/about/', 'About')}</li>
       </ul>
-      <a class="button button-primary button-small nav-cta" href="/contact/">Start a conversation</a>
+      <a class="button button-primary button-small nav-cta" href="/contact/">Start with one problem</a>
     </nav>
   </div>
 </header>`;

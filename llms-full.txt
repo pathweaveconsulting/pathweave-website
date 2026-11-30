@@ -1,24 +1,24 @@
 # PathWeave — full reference
 
-> PathWeave is a management consulting and advisory firm founded in April 2020. It helps founders and leadership teams strengthen the systems behind growth: sales processes, CRM, data and dashboards, HR and people systems, roles, operating routines and execution. Website: https://pathweave.in/
+> PathWeave is a business and management consulting firm founded in April 2020. It works with founder-led and promoter-run businesses as one team across the whole business, not one department at a time: strategy, sales, distribution, CRM and data analytics; recruitment, performance, HR policies, payroll and statutory compliance; plant profitability; skilling, training and onboarding; and subsidies, incentives, licences and approvals. Website: https://pathweave.in/
 
-This file summarises facts published on pathweave.in. Where it quotes outcomes from a founder's earlier career, those are employer results from before PathWeave, not PathWeave client results. Last reviewed: 20 November 2026.
+This file summarises facts published on pathweave.in. Where it quotes outcomes from a founder's earlier career, those are employer results from before PathWeave, not PathWeave client results. Last reviewed: 30 November 2026.
 
 ## Identity
 
 - Official name: PathWeave
 - Brand line: Strategy. Transformation. Growth.
-- Type: Management consulting and advisory firm
+- Type: Business and management consulting firm, from strategy to execution
 - Founded: April 2020
 - Website: https://pathweave.in/
 - Email: growth@pathweave.in
 - Phone / WhatsApp: +91 77008 83315
 - LinkedIn: https://www.linkedin.com/company/pathweave-consulting
-- Geography: PathWeave works with organisations across India. Current on-ground presence includes Hyderabad, Nagpur and Bhopal, with remote consulting support where appropriate.
+- Offices: Hyderabad (base and primary market, including Secunderabad), Nagpur and Bhopal. Indore and Delhi NCR are supported remotely, and PathWeave serves clients across India.
 
 ## Positioning
 
-Growth problems are often systems problems. PathWeave works on connected people, processes, data, technology and execution rather than treating them as isolated functional fixes. It works mainly with growing SMEs, promoter-led companies and mid-market businesses moving from founder-led decisions to structured management.
+PathWeave's homepage line is "One team for your whole business, not one department at a time." Sales, people, plant operations and compliance are run as one system with one source of truth. PathWeave diagnoses the problem, builds the fix with the client's team and stays until the client's team runs it on its own. It works mainly with growing SMEs, promoter-led companies and mid-market businesses moving from founder-led decisions to structured management. Work usually starts with one problem at a fixed price agreed upfront, with no obligation to continue.
 
 ## Framework: PW-3 Sutra
 
@@ -29,144 +29,150 @@ People, Process and Technology are designed together:
 
 ## Method
 
-Diagnose → Design → Implement → Enable → Measure. PathWeave diagnoses before prescribing, designs for the real organisation, supports implementation where required, builds ownership with the client team, and sets practical measures for adoption and outcomes.
+Diagnose → Design → Implement → Enable → Measure. PathWeave diagnoses before prescribing, designs for the real organisation, supports implementation where required, builds ownership with the client team, and sets practical measures for adoption and outcomes. Results are measured against a baseline recorded before work starts and signed off by the owner or finance head.
 
-## BusinessOS — business, management and technology transformation
+## Practices
+
+PathWeave works through five practices: BusinessOS, PeopleOS, Manufacturing Advisory, Skill HubOS and Government Advisory.
+
+## BusinessOS — Strategy, Sales, Distribution, CRM and Data Analytics
 https://pathweave.in/businessos/
 
-Core authority and service pages:
-- Sales Transformation — https://pathweave.in/businessos/sales-transformation/
-- Sales Excellence Operating Model — https://pathweave.in/businessos/sales-excellence-operating-model/
-- Commercial Excellence — https://pathweave.in/businessos/commercial-excellence/
-- Sales Operations & RevOps — https://pathweave.in/businessos/sales-operations-revops/
-- CRM Adoption & Governance — https://pathweave.in/businessos/crm-adoption-governance/
-- Sales Forecasting & Pipeline Governance — https://pathweave.in/businessos/sales-forecasting-pipeline-governance/
-- GTM & Channel Execution — https://pathweave.in/businessos/gtm-channel-execution/
-- Sales Excellence & Commercial Excellence — https://pathweave.in/businessos/sales-commercial-excellence/
-- CRM & Revenue Operations — https://pathweave.in/businessos/crm-revenue-operations/
-- Sales Dashboards & BI — https://pathweave.in/businessos/sales-dashboards-bi/
+BusinessOS finds where revenue and margin leak in sales, distribution and reporting, puts a number on each leak, fixes it with the client's team and stays until the team runs it. It is led by founder Srrinivas Sharrma. The usual starting point is the Sales & CRM Health Check.
 
-## PeopleOS — people and HR transformation
+Strategy:
+- Growth Priorities Plan — https://pathweave.in/businessos/growth-priorities-plan/ — A fixed-scope plan for owners: which markets, customers and products to back, how the business model must work, and a 90-day execution roadmap with owners.
+- Commercial Excellence — https://pathweave.in/businessos/commercial-excellence/ — For when volume grows but discounts, schemes and incentives eat the margin.
+
+Sales:
+- Sales Excellence Consulting — https://pathweave.in/businessos/sales-commercial-excellence/ — One way of selling, coaching and reviewing across managers, plus sales process, targets, coverage and incentives.
+- Sales Forecasting & Pipeline Governance — https://pathweave.in/businessos/sales-forecasting-pipeline-governance/ — Stage definitions, forecast categories, close-date discipline and review cadence.
+- Sales Transformation — https://pathweave.in/businessos/sales-transformation/ — For when process, CRM, reports and reviews all need to change together.
+
+Distribution:
+- Distributor Health Review — https://pathweave.in/businessos/distributor-health-review/ — A fixed-fee review of a distributor network: sell-in against sell-out, coverage, collections, claims and the return each distributor earns, distributor by distributor.
+- GTM & Channel Execution — https://pathweave.in/businessos/gtm-channel-execution/ — Direct, distributor or hybrid route to market for a city, segment or product, and how to run it.
+
+CRM:
+- CRM & Revenue Operations — https://pathweave.in/businessos/crm-revenue-operations/ — Requirements, set-up, migration, pipeline and workflows on Salesforce or Microsoft Dynamics 365, so the CRM matches how the team sells; clear owners for targets, territories, records and reports; and getting a live CRM actually used.
+
+Data Analytics:
+- Sales Dashboards & BI — https://pathweave.in/businessos/sales-dashboards-bi/ — One source of truth for sales, so reviews start from the same figures.
+
+## PeopleOS — Recruitment, Performance, HR Policies, Payroll and Statutory Compliance
 https://pathweave.in/peopleos/
 
-PeopleOS treats HR as part of the operating system of a growing business: organisation structure, role clarity, manager capability, performance, recruitment, HR operations, HR technology and service ownership are designed as connected parts.
+PeopleOS runs and fixes HR, payroll and compliance work for growing businesses in India: salaries ready on the agreed date, filings made before they are due, roles filled with people who stay and performance reviews that happen. It is led by founder Renu Dhanopia Sharma. The usual starting point is the HR Health Check.
 
-### Flagship PeopleOS pillar
+Five core areas:
+- Recruitment & Talent — https://pathweave.in/peopleos/recruitment-talent/ — Clear role briefs, structured interviews, faster decisions and onboarding that keeps new joiners past the first 90 days.
+- Performance Management — https://pathweave.in/peopleos/performance-management/ — Clear expectations, regular manager check-ins and a review cycle managers can run.
+- HR Policies and Employee Handbook — https://pathweave.in/peopleos/hr-policies-handbook/ — HR policies and an employee handbook written for the business's size and states: leave, attendance, conduct, POSH, expenses, grievance, exits and letter templates. Fixed scope, fixed price agreed upfront.
+- Payroll and Statutory Compliance — https://pathweave.in/peopleos/payroll-statutory-compliance/ — Monthly payroll and PF, ESI, Professional Tax, Labour Welfare Fund and TDS on salary, run to a compliance calendar, with a monthly report. The client approves and releases payments. Work starts with a fixed-scope Statutory Compliance Audit (https://pathweave.in/peopleos/payroll-statutory-compliance/#compliance-audit), which lists gaps ranked by risk, or with a direct handover if records are in order.
+
+Recurring HR services:
+- HR Outsourcing — https://pathweave.in/peopleos/hr-outsourcing/ — Defined recurring HR work such as payroll, compliance, onboarding, exits and HR records, with named owners and monthly reporting.
+- Fractional HR — https://pathweave.in/peopleos/fractional-hr/ — An experienced HR lead for a set number of days, without a full-time senior hire.
+- HR Operations & HRMS — https://pathweave.in/peopleos/hr-operations-hrms/ — Cleaner employee data, joining-to-exit workflows and an HRMS chosen and set up for how the business runs HR.
+
+Structure and HR design:
+- Organisation Design & Role Clarity — https://pathweave.in/peopleos/organisation-design-role-clarity/ — Reporting lines, decision rights and clearly written roles.
+- HR Operating Model — https://pathweave.in/peopleos/hr-operating-model/ — What HR owns, what managers own, and how HR work gets done as the business grows.
+- HR Transformation — https://pathweave.in/peopleos/hr-transformation/ — Redesign of HR processes, systems, data and manager routines together.
+
+All HR services by business stage: https://pathweave.in/peopleos/hr-services/
+
+### PeopleOS by business stage and industry
 
 HR Consulting for SMEs — https://pathweave.in/peopleos/hr-consulting-smes/
-
-This is the broadest PeopleOS growth-stage pillar. It helps growing SMEs move from informal founder-led people decisions toward a practical people operating system without importing unnecessary large-company bureaucracy. It covers:
-- organisation structure and role clarity;
-- manager responsibilities and capability;
-- performance management;
-- recruitment and onboarding;
-- HR operations and employee lifecycle;
-- HRMS and people data;
-- HR operating-model choices;
-- the appropriate mix of internal HR, fractional HR and outsourced support.
-
-PathWeave uses a practical SME growth-stage framework: approximately 1–20 employees for foundations, 20–50 for process consistency, 50–100 for clearer HR ownership and manager systems, 100–200 for operating-model and performance governance, and 200+ for more specialist HR capability and transformation. These are practical guides rather than statutory thresholds.
-
-### PeopleOS industry sub-pillars
+Helps growing SMEs move from informal founder-led people decisions toward a practical people operating system without unnecessary large-company bureaucracy: organisation structure and role clarity, manager capability, performance, recruitment and onboarding, HR operations, HRMS and the mix of internal, fractional and outsourced HR support. It uses a practical growth-stage guide: approximately 1–20 employees for foundations, 20–50 for process consistency, 50–100 for clearer HR ownership and manager systems, 100–200 for operating-model and performance governance, and 200+ for specialist HR capability. These are practical guides rather than statutory thresholds.
 
 HR Consulting for Startups — https://pathweave.in/peopleos/hr-consulting-startups/
-- stage-appropriate people foundations;
-- first hires and role clarity;
-- repeatable recruitment and onboarding;
-- first-time manager capability;
-- lightweight performance systems;
-- HR ownership as the company scales.
+Stage-appropriate people foundations: first hires and role clarity, repeatable recruitment and onboarding, first-time manager capability, lightweight performance systems and HR ownership as the company scales.
+
+HR Outsourcing for Manufacturing Plants — https://pathweave.in/peopleos/hr-outsourcing-for-manufacturing-plants/
+Shift attendance, contractor reconciliation, hiring and payroll inputs for plants, according to the agreed scope.
 
 HR Consulting for Pharma & Life Sciences — https://pathweave.in/peopleos/hr-consulting-pharma-life-sciences/
-- workforce planning across specialist and multi-location contexts;
-- organisation and role clarity;
-- specialist recruitment;
-- performance and capability systems;
-- multi-location HR operations;
-- HRMS and people data.
-This page describes PeopleOS people/HR capability and does not claim pharmaceutical regulatory consulting or unverified pharma client delivery.
+Workforce planning, organisation and role clarity, specialist recruitment, performance and capability systems, multi-location HR operations, and HRMS and people data. This page describes people and HR capability and does not claim pharmaceutical regulatory consulting or unverified pharma client delivery.
 
 HR Consulting for IT & Technology — https://pathweave.in/peopleos/hr-consulting-it-technology/
-- specialist hiring;
-- role and career architecture;
-- technical versus managerial progression;
-- first-time manager capability;
-- performance management;
-- distributed/hybrid people operations;
-- HRMS and workforce data.
-This page describes PeopleOS capability and does not claim unverified technology-sector client outcomes.
+Specialist hiring, role and career architecture, technical versus managerial progression, first-time manager capability, performance management, distributed/hybrid people operations, and HRMS and workforce data. This page does not claim unverified technology-sector client outcomes.
 
 HR Consulting for GCCs — https://pathweave.in/peopleos/hr-consulting-gccs/
-- workforce planning;
-- organisation and role architecture;
-- global-local HR ownership;
-- talent acquisition;
-- manager capability;
-- HR service delivery;
-- people data and governance.
-This page is specifically about people strategy, organisation and HR operating systems for GCCs. It does not position PathWeave as providing entity incorporation, tax, transfer pricing, immigration, company-law or regulatory-approval services.
+Workforce planning, organisation and role architecture, global-local HR ownership, talent acquisition, manager capability, HR service delivery, and people data and governance for Global Capability Centres. It does not position PathWeave as providing entity incorporation, tax, transfer pricing, immigration, company-law or regulatory-approval services.
 
-### Shared PeopleOS functional authority
+## Manufacturing Advisory — Plant EBITDA, Manpower, Productivity (OEE), Quality and Material Costs
+https://pathweave.in/manufacturing-advisory/
 
-HR Transformation — https://pathweave.in/peopleos/hr-transformation/
-Redesign of HR operating models, processes, governance, technology, data, manager routines and adoption.
+Manufacturing Advisory is plant profitability consulting for founder-led and promoter-run manufacturers. Clients start with the 45-day Plant Profit Diagnostic or one of 16 focused, fixed-fee 30-day sprints, and can continue into Implementation Support. Each finding is valued in rupees per month; a saving counts only after it has held for three consecutive months and is signed off by the client's CFO.
 
-HR Operating Model — https://pathweave.in/peopleos/hr-operating-model/
-Clarifies the HR mandate, manager responsibilities, service boundaries, decision rights, governance and the right internal/fractional/outsourced capacity mix.
+- Plant Profit Diagnostic (45 days) — https://pathweave.in/manufacturing-advisory/plant-profit-diagnostic/ — A full review across every cost area, with each leakage sized in rupees per month and turned into a six-month implementation plan.
+- Implementation Support — https://pathweave.in/manufacturing-advisory/implementation-support/
 
-Organisation Design & Role Clarity — https://pathweave.in/peopleos/organisation-design-role-clarity/
-Structures, role purpose, accountabilities, spans, layers, decision rights and cross-functional interfaces.
+30-day sprints, grouped as on the practice page:
+- Material: Material Cost Leakage Scan — https://pathweave.in/manufacturing-advisory/material-cost-leakage-scan/ ; Purchase Price Health Check — https://pathweave.in/manufacturing-advisory/purchase-price-health-check/ ; Scrap and Yield Recovery Sprint — https://pathweave.in/manufacturing-advisory/scrap-yield-recovery/
+- Manpower: Manpower Productivity Study — https://pathweave.in/manufacturing-advisory/manpower-productivity-study/
+- Productivity and Maintenance: Maintenance, Spares and OEE Sprint — https://pathweave.in/manufacturing-advisory/maintenance-spares-oee/ ; Capacity and Outsourcing Review — https://pathweave.in/manufacturing-advisory/capacity-outsourcing-review/ ; Shopfloor SOPs, Standard Work and Training Manuals — https://pathweave.in/manufacturing-advisory/sops-standard-work-training/
+- Quality: Rejection and Quality Cost Sprint — https://pathweave.in/manufacturing-advisory/rejection-quality-cost-sprint/
+- Planning and Delivery: Production Planning and On-Time Delivery Sprint — https://pathweave.in/manufacturing-advisory/production-planning-delivery/
+- Plant Data: Plant MIS and Daily Production Dashboard — https://pathweave.in/manufacturing-advisory/plant-mis-production-dashboard/
+- Commercial and Cash: Price Recovery and Product Margin Review — https://pathweave.in/manufacturing-advisory/price-recovery-product-margin-review/ ; Incentives and Recoveries Review — https://pathweave.in/manufacturing-advisory/incentives-recoveries-review/ ; Inventory and Working Capital Scan — https://pathweave.in/manufacturing-advisory/inventory-working-capital-scan/ ; Group Transfer Pricing Review — https://pathweave.in/manufacturing-advisory/group-transfer-pricing-review/
+- Utilities and Overheads: Energy and Utilities Audit — https://pathweave.in/manufacturing-advisory/energy-utilities-audit/ ; Indirect Spend and Freight Review — https://pathweave.in/manufacturing-advisory/indirect-spend-freight-review/
 
-Performance Management — https://pathweave.in/peopleos/performance-management/
-Clear expectations, manager check-ins, evidence, calibration, development and consequences/recognition built around a management rhythm rather than an annual form.
+Newer sprints:
+- Shopfloor SOPs, Standard Work and Training Manuals — A 30-day sprint that writes shopfloor SOPs from observation at the line, sets standard work and trains operators so the SOPs are followed on every shift.
+- Plant MIS and Daily Production Dashboard — A 30-day sprint to build one plant MIS covering output, OEE, rejection, manpower and material by shift and line, with a daily review rhythm on tools the plant already has.
+- Production Planning and On-Time Delivery Sprint — A 30-day sprint on schedule adherence, PPC discipline, material and capacity readiness before plan release, and on-time-in-full delivery.
 
-HR Operations & HRMS — https://pathweave.in/peopleos/hr-operations-hrms/
-Practical HR processes, employee data, HRMS requirements, reporting, workflows and automation.
+Regional pages: Hyderabad — https://pathweave.in/manufacturing-advisory/hyderabad/ ; Delhi NCR — https://pathweave.in/manufacturing-advisory/delhi-ncr/ ; Nagpur — https://pathweave.in/manufacturing-advisory/nagpur/ ; Bhopal — https://pathweave.in/manufacturing-advisory/bhopal/ ; Indore — https://pathweave.in/manufacturing-advisory/indore/
 
-Recruitment & Talent — https://pathweave.in/peopleos/recruitment-talent/
-Role definition, recruitment process, assessment, hiring workflows and onboarding support.
+## Skill HubOS — Skilling, Employability, Training and Onboarding
+https://pathweave.in/skillhubos/
 
-Fractional HR — https://pathweave.in/peopleos/fractional-hr/
-Experienced HR leadership without the commitment of a full-time senior hire.
+Skill HubOS helps employers get new hires productive faster and train teams to the standard the business needs, using the client's own roles, processes and standards. Work starts with a fixed-scope Training Needs and Onboarding Check (https://pathweave.in/skillhubos/#check), which gives a role-by-role skills gap map, a review of current onboarding, a baseline and a prioritised training and onboarding plan. Separately, Skill HubOS has a longer-term aim to connect colleges, employers, government programmes and trainers; that partner network is still being built.
 
-HR Outsourcing — https://pathweave.in/peopleos/hr-outsourcing/
-Defined external support across recurring HR operations, recruitment and employee lifecycle work.
+- New-Hire Onboarding Programme — https://pathweave.in/skillhubos/new-hire-onboarding/ — A fixed-scope programme that plans every new hire's first 90 days: role checklists, a buddy system, manager check-ins and a readiness sign-off.
+- Sales Team Capability Programme — https://pathweave.in/skillhubos/sales-team-capability/ — Selling skills built around the company's own sales process, steady CRM habits and a coaching rhythm for sales managers. Fixed scope, fixed price agreed upfront.
+- Supervisor and First-time Manager Training — https://pathweave.in/skillhubos/supervisor-manager-training/ — Practical training for supervisors and new managers: running a shift or team, daily reviews, handling people issues, and basic HR and safety duties.
 
-## Manufacturing Advisory
+## Government Advisory — Subsidies and Incentives, Licences and Approvals
+https://pathweave.in/government-advisory/
 
-PathWeave works through five practices: BusinessOS, PeopleOS, Skill HubOS, Government Advisory and Manufacturing Advisory. Manufacturing Advisory helps manufacturers examine plant profitability through a 45-day Plant Profit Diagnostic or one of 13 focused, 30-day sprints. Clients can continue into implementation support. Renu Dhanopia Sharma leads the Manpower Productivity Study.
+Government Advisory helps founder-led businesses claim the central and state subsidies and incentives they are entitled to, and plan licences and approvals for a new plant, branch, warehouse or expansion so they do not delay the launch. It covers projects and units in Telangana, Maharashtra, Madhya Pradesh and Delhi NCR, along with central schemes. PathWeave prepares eligibility assessments, applications, documentation, timelines and follow-up with the client's own team; the business signs, submits and owns every application. PathWeave does not offer liaison, influence or lobbying services, does not deal with officials on a client's behalf outside the formal application process, does not promise sanctions or approvals, does not file GST or income tax returns and does not give legal opinions. For existing plants, the related Manufacturing Advisory offer is the Incentives and Recoveries Review.
 
-- Manufacturing Advisory: https://pathweave.in/manufacturing-advisory/
-- Plant Profit Diagnostic: https://pathweave.in/manufacturing-advisory/plant-profit-diagnostic/
-- Manpower Productivity Study: https://pathweave.in/manufacturing-advisory/manpower-productivity-study/
-- Purchase Price Health Check: https://pathweave.in/manufacturing-advisory/purchase-price-health-check/
-- Material Cost Leakage Scan: https://pathweave.in/manufacturing-advisory/material-cost-leakage-scan/
-- Implementation Support: https://pathweave.in/manufacturing-advisory/implementation-support/
-- PeopleOS HR Outsourcing for Manufacturing Plants: https://pathweave.in/peopleos/hr-outsourcing-for-manufacturing-plants/ — shift attendance, contractor reconciliation, hiring and payroll inputs, according to the agreed scope.
+- Incentive Eligibility Check — https://pathweave.in/government-advisory/incentive-eligibility-check/ — Which central and state subsidies and incentives a project or unit may qualify for, with an eligibility map, document list and claim plan. Fixed scope and price.
+- Approvals Roadmap — https://pathweave.in/government-advisory/approvals-roadmap/ — The licences, registrations and approvals a new plant, branch, warehouse or city launch needs, in order, with documents, owners and target dates. Fixed scope.
 
 ## Focused entry offers
 
-- HR Health Check — https://pathweave.in/peopleos/hr-health-check/ — review one HR area such as HR operations, policies and compliance, performance management, recruitment, organisation and role clarity, HRMS or employee lifecycle. Small fixed price agreed upfront.
-- Sales & CRM Health Check — https://pathweave.in/businessos/sales-crm-health-check/ — one sales/CRM focus. Small fixed price agreed upfront.
+- HR Health Check — https://pathweave.in/peopleos/hr-health-check/ — A fixed-price review of one HR area, such as payroll, hiring, performance or policies, with a gap map, prioritised fixes and a next step.
+- Sales & CRM Health Check — https://pathweave.in/businessos/sales-crm-health-check/ — A small paid review of one area: CRM requirements, sales process, distributor health or city expansion.
+- Statutory Compliance Audit — https://pathweave.in/peopleos/payroll-statutory-compliance/#compliance-audit — A fixed-scope check of statutory compliance for an agreed period, with gaps ranked by risk.
+- Training Needs and Onboarding Check — https://pathweave.in/skillhubos/#check — A fixed-scope review of how people join the business and how they are trained.
 - Free readiness assessment — https://pathweave.in/diagnostic/ — 15 questions, about 5 minutes, indicative scores across People, Process and Technology; responses are calculated in the browser.
+
+PathWeave does not publish fees. Each review, programme or sprint has a fixed price agreed upfront after a short conversation about scope.
 
 ## Founders
 
 ### Srrinivas Sharrma — Founder, leads BusinessOS
 https://pathweave.in/about/srrinivas-sharrma/
-Business leader with 18+ years across revenue growth, sales transformation, Sales Excellence, Commercial Excellence, sales operations, CRM and go-to-market execution.
+Sales, CRM and business systems. 18+ years across PepsiCo, Kohler India and Naukri.com, spanning revenue growth, sales transformation, Sales Excellence, Commercial Excellence, sales operations, CRM and go-to-market execution.
 - Agro Tech Foods and PepsiCo: frontline and regional sales; at PepsiCo led the Maharashtra premium beverage business (Tropicana, Gatorade, Himalayan); Tropicana market share moved from 44% to 52% in that role.
 - Kohler India: led Retail and Projects across Andhra Pradesh and Telangana, including 5× retail growth over four years; later national Sales Development, then Business Process Excellence – Commercial. National Salesforce adoption covered four regions, 150+ Sales and Marketing employees and 500+ dealers.
 - Info Edge (Naukri.com): Senior Vice President – Sales Planning & Excellence; led Microsoft Dynamics CRM adoption across 700+ sales users and 11 branches.
 
-Authority evidence pages:
+Career evidence pages:
 - Kohler Salesforce & Sales Excellence — https://pathweave.in/about/srrinivas-sharrma/kohler-salesforce-sales-excellence/
 - Kohler Business Process Excellence — Commercial — https://pathweave.in/about/srrinivas-sharrma/kohler-business-process-excellence-commercial/
 - Info Edge Sales Operations & CRM — https://pathweave.in/about/srrinivas-sharrma/info-edge-sales-operations-crm/
 
 ### Renu Dhanopia Sharma — Founder, leads PeopleOS
 https://pathweave.in/about/
-PeopleOS draws on Renu Dhanopia Sharma’s HR leadership, consulting and outsourced HR delivery experience across organisation structures, policies, recruitment, performance management, HR operations and people systems.
+Payroll, statutory compliance and HR operations. 11 years in corporate roles and 4 in HR advisory. She leads payroll, statutory compliance and HR operations work for PeopleOS clients, drawing on HR leadership, consulting and outsourced HR delivery across organisation structures, policies, recruitment, performance management, HR operations and people systems.
+
+PathWeave also draws on a bench of specialists when the work needs it.
 
 ## Insights
 
@@ -186,7 +192,10 @@ https://pathweave.in/insights/
 
 ## Locations
 
+PathWeave's base and primary market is Hyderabad and Secunderabad, with local offices in Nagpur and Bhopal. Indore and Delhi NCR are supported remotely, and PathWeave serves clients across India.
+
 - Hyderabad & Secunderabad — https://pathweave.in/locations/hyderabad/
 - Nagpur — https://pathweave.in/locations/nagpur/
 - Bhopal — https://pathweave.in/locations/bhopal/
 - Indore — https://pathweave.in/locations/indore/
+- Contact — https://pathweave.in/contact/
