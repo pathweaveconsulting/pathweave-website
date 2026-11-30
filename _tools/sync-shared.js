@@ -55,7 +55,7 @@ function header(urlPath) {
         <li>${link('/insights/', 'Insights')}</li>
         <li>${link('/about/', 'About')}</li>
       </ul>
-      <a class="button button-primary button-small nav-cta" href="/contact/">Start a conversation</a>
+      <a class="button button-primary button-small nav-cta" href="/contact/">Start with one problem</a>
     </nav>
   </div>
 </header>`;
