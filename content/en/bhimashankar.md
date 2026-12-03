@@ -1,0 +1,25 @@
+---
+{
+  "slug": "bhimashankar",
+  "title": "Bhimashankar",
+  "location": "Location traditions differ",
+  "status": "Sourced draft · Sanskrit and local review pending",
+  "reviewer": null,
+  "source": {
+    "title": "Shiva Purana · Koti Rudra Samhita, chapter 21",
+    "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226522.html"
+  },
+  "episodes": [
+    {
+      "title": "Worship in captivity",
+      "text": "Bhima held a king captive. The king continued to worship Shiva through a linga made of earth.",
+      "verses": "1–29"
+    },
+    {
+      "title": "Shiva protects the devotee",
+      "text": "Bhima attacked the linga. Shiva appeared, defeated Bhima and stayed at the request of the gods and sages.",
+      "verses": "30–end"
+    }
+  ]
+}
+---

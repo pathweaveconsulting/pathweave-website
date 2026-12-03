@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "astro": "^7.4.14",
+    "pagefind": "^1.6.0"
+  },
+  "scripts": {
+    "build": "astro build && pagefind --site dist"
+  }
+}

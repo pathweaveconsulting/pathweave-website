@@ -1,8 +1,0 @@
-.git
-.assetsignore
-wrangler.jsonc
-_tools
-_internal
-_config.yml
-CNAME
-.wrangler

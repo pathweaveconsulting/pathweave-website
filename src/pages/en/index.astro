@@ -1,0 +1,20 @@
+---
+import { getCollection } from 'astro:content';
+import Shell from '../../layouts/Shell.astro';
+import { order, stotra } from '../../pilot.mjs';
+const entries = await getCollection('jyotirlingas');
+if (entries.length !== order.length || order.some(slug => !entries.some(e => e.data.slug === slug))) {
+  throw new Error('The pilot must contain all twelve distinct Jyotirlinga records.');
+}
+const temples = order.map(slug => entries.find(e => e.data.slug === slug).data);
+---
+<Shell title="The twelve Jyotirlingas">
+<div class="hero"><p class="eyebrow">English pilot · Private preview</p><h1>The twelve Jyotirlingas</h1><p>Read the sacred stories associated with twelve places where Shiva is worshipped as a Jyotirlinga. Each temple page gives the account, its source and its review status.</p><a href="/en/prologue/">Read the Prologue</a></div>
+<h2 id="temples">Explore the temples</h2>
+<p>The <a href={stotra}>Dvadasa Jyotirlinga Stotra</a> gives this collection its twelve names.</p>
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css" />
+<div id="search"></div>
+<script is:inline src="/pagefind/pagefind-ui.js"></script>
+<script is:inline>if (window.PagefindUI) new window.PagefindUI({element:'#search',showImages:false});</script>
+<div class="grid">{temples.map(t => <article class="card"><h3><a href={'/en/jyotirlingas/'+t.slug+'/'}>{t.title}</a></h3><p>{t.location}</p><p class="status">Sourced draft</p></article>)}</div>
+</Shell>

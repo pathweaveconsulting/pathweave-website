@@ -1,0 +1,36 @@
+---
+import { getCollection } from 'astro:content';
+import Shell from '../../../layouts/Shell.astro';
+import { contested, order, stotra } from '../../../pilot.mjs';
+import { crossChecks } from '../../../purana-cross-checks.mjs';
+export async function getStaticPaths() {
+  const entries = await getCollection('jyotirlingas');
+  return entries.map(({data}) => ({params:{slug:data.slug}, props:{temple:data, all:entries.map(e=>e.data)}}));
+}
+const { temple: t, all } = Astro.props;
+const position = order.indexOf(t.slug);
+const related = [order[(position+11)%12],order[(position+1)%12]].map(slug=>all.find(x=>x.slug===slug));
+const panel = contested[t.slug];
+const parallels = crossChecks[t.slug] ?? [];
+const isSomnath = t.slug === 'somnath';
+const isKedara = t.slug === 'kedarnath';
+---
+<Shell title={t.title} description={t.episodes[0].text}>
+<article class="reading">
+<a href="/en/#temples">All Jyotirlingas</a>
+<h1 data-pagefind-meta="title">{t.title}</h1>
+<p class="status">{t.status}</p>
+<section><h2>At a glance</h2><p>Deity: Shiva. Location: {t.location}.</p><p><a href="/en/prologue/">Prologue · The column of light</a></p></section>
+{panel && <section><h2>Where is it?</h2><p>The <a href={stotra}>Stotra</a> uses the wording <i lang="sa-Latn">{panel.wording}</i>. Regional traditions connect the name with different shrines. The identifications below are documented examples and need local review.</p><div class="grid">{panel.places.map(([name,basis,url])=><div class="panel"><h3>{name}</h3><p>{basis}</p><a href={url}>Source for this identification</a></div>)}</div></section>}
+<section><h2>The story in 60 seconds</h2><p><strong>Tradition says.</strong> {t.episodes.map(e=>e.text).join(' ')}</p><a class="citation" href={t.source.url}>{t.source.title}</a></section>
+<section><h2>Retelling by episode</h2>{t.episodes.map((e,i)=><div id={'episode-'+(i+1)}><h3>{e.title}</h3><p>{e.text}</p><a class="citation" href={t.source.url}>{t.source.title} · verses {e.verses}</a></div>)}</section>
+<section><h2>Sacred geography</h2><p>{panel ? 'See the location traditions above.' : t.location + '.'} Shrine-specific sacred trees await source verification.</p>{isSomnath && <p>The tradition places Chandra’s worship at Prabhasa and mentions the invocation of the Sarasvati and other sacred waters. <a href={t.source.url}>Chapter 14, verses 36–39</a>.</p>}</section>
+<section><h2>Original text</h2><p>Sanskrit transcription, transliteration and gloss await edition and verse verification.</p></section>
+<section><h2>Other traditions</h2>{isKedara ? <div class="grid"><div class="panel"><h3>Nara and Narayana</h3><p>The account above links the shrine to the worship of these two sages.</p><a href={t.source.url}>Koti Rudra Samhita, chapter 19, verses 2–12</a></div><div class="panel"><h3>Pandavas and Panch Kedar</h3><p>In the Panch Kedar account, Shiva hides in the form of a buffalo. Bhima recognises him, and Kedarnath is linked to the buffalo’s hump.</p><a href="https://www.uttarakhandtourism.gov.in/tourism-circuit-details/panch-kedar-circuit">Uttarakhand Tourism · Panch Kedar</a></div></div> : <p>Additional accounts await source verification.</p>}</section>
+<section><h2>History</h2>{isSomnath ? <p>The Government of India’s historical account dates Mahmud of Ghazni’s attack on the temple to 1026 CE and describes later rebuilding. <a href="https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&amp;NoteId=158477&amp;id=158477&amp;lang=1&amp;reg=44">Press Information Bureau · Somnath historical account</a>.</p> : <p>Historical sources and dates await verification.</p>}</section>
+<section><h2>Festivals</h2><p>Festival details await local verification.</p></section>
+{parallels.length > 0 && <section><h2>Skanda and Brahma Purana cross-checks</h2><div class="grid"><div class="panel"><h3>Shiva Purana account</h3><p>{t.episodes.map(e => e.text).join(' ')}</p><a href={t.source.url}>{t.source.title}</a></div>{parallels.map(p => <div class="panel"><h3>{p.type}</h3><p>{p.finding}</p><a href={p.url}>{p.citation}</a></div>)}</div><p class="status">Editorial cross-check · Sanskrit and local sign-off pending.</p></section>}
+<section><h2>Sources and review status</h2><ul><li><a href={t.source.url}>{t.source.title}</a> · chapter and verse numbering follow the linked reference edition.</li><li><a href={stotra}>Dvadasa Jyotirlinga Stotra · Shri Kashi Vishwanath Temple</a></li></ul><p>{t.status}. Named reviewer: {t.reviewer ?? 'pending'}. The English text is an AI-assisted paraphrase from the cited reference. See the <a href="/en/editorial/">editorial policy</a> for the publication gate.</p></section>
+<section><h2>Related temples</h2><ul>{related.map(r=><li><a href={'/en/jyotirlingas/'+r.slug+'/'}>{r.title}</a></li>)}</ul></section>
+</article>
+</Shell>
