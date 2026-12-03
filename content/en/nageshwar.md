@@ -12,8 +12,8 @@
   "episodes": [
     {
       "title": "Supriya in prison",
-      "text": "Captives were held in the city. Their leader, a Vaishya named Supriya, continued his worship of Shiva in prison.",
-      "verses": "41–44",
+      "text": "The prisoners’ leader was a Vaishya named Supriya. In prison he continued to worship Shiva, including through mental meditation.",
+      "verses": "41–50",
       "source": {
         "title": "Shiva Purana · Koti Rudra Samhita, chapter 29",
         "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226530.html"
@@ -35,7 +35,7 @@
       "verses": "29–42"
     }
   ],
-  "summary": "Supriya was a devotee of Shiva and the leader of a group of prisoners. He kept worshipping Shiva in captivity. An attendant saw Shiva and told Daruka, the king of the demons. Daruka questioned the captive about his worship and ordered his death. The devotee called on Shiva, who appeared and saved him. The story then turns to Darukā, a female figure who asks Parvati to protect her people. Shiva says he will stay in the forest to protect his devotees. The chapter gives the names Nageshvara and Nageshvari to Shiva and the goddess there. A later episode concerns Virasena, son of Mahasena. After Virasena worships for twelve years, Shiva appears to him and explains how to reach and worship at the shrine.",
+  "summary": "Supriya was a devotee of Shiva and the leader of a group of prisoners. He kept worshipping Shiva in captivity through meditation. An attendant saw Shiva and told Daruka, the king of the demons. Daruka questioned the captive about his worship and ordered his death. The devotee called on Shiva, who appeared and saved him. The story then turns to Darukā, a female figure who asks Parvati to protect her people. Shiva says he will stay in the forest to protect his devotees. The chapter gives the names Nageshvara and Nageshvari to Shiva and the goddess there. A later episode concerns Virasena, son of Mahasena. After Virasena worships for twelve years, Shiva appears to him and explains how to reach and worship at the shrine.",
   "correctionUrl": "https://github.com/pathweaveconsulting/pathweave-website/issues/new?title=Sthala+Purana+correction%3A+Nageshwar&body=Passage+or+section%3A%0A%0ASuggested+correction%3A%0A%0ASource+and+verse%3A%0A"
 }
 ---
