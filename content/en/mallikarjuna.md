@@ -20,6 +20,7 @@
       "text": "Shiva and Parvati followed their son. When he went farther away, they stayed behind in a radiant form. The chapter connects that place with Mallikarjuna.",
       "verses": "13–19"
     }
-  ]
+  ],
+  "summary": "When Kumara returned to Kailasa, the sage Narada told him that Ganesha had married. Kumara bowed to his parents, Shiva and Parvati, but left for Mount Krauncha despite their objections. Parvati missed him. Shiva sent gods and sages to ask him to come home. They bowed to Kumara and urged him to return. Their appeal failed, and they went back to Shiva. His parents then went to see him themselves. When Kumara heard they had arrived, he moved farther away. Shiva and Parvati stayed behind in a form of fire. The story says the two continued to visit him out of affection. Shiva went on the new moon and Parvati on the full moon. The account connects their stay on the mountain with the sacred image of Shiva known as Mallikarjuna."
 }
 ---

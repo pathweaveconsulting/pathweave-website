@@ -8,6 +8,7 @@ export const collections = {
       slug: z.string().min(1),
       title: z.string().min(1),
       location: z.string().min(1),
+      summary: z.string().trim().min(1),
       status: z.string().min(1),
       reviewer: z.string().min(1).nullable(),
       source: z.object({ title: z.string().min(1), url: z.string().url() }),

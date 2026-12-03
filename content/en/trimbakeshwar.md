@@ -20,6 +20,7 @@
       "text": "The Ganga agreed to remain if Shiva stayed with her. The chapter ties the river Gautami and the shrine of Tryambaka to this request.",
       "verses": "30–54"
     }
-  ]
+  ],
+  "summary": "When Shiva invited Gautama to ask for a boon, the sage asked for the Ganga. He wanted the river to help the world. The waters appeared before him in the form of a woman. She asked Shiva to remain there with her, with his consort and attendants. Shiva agreed to stay and asked her to stay too. The gods and sages came and honoured Gautama and the river. They also asked Shiva and Ganga to stay for the benefit of people. Both did so. At that place, the river became known as Gautami. Shiva’s sacred image became known as Tryambaka. The chapter places the Jyotirlinga, a sacred form of Shiva associated with light, on the banks of the Gautami river."
 }
 ---

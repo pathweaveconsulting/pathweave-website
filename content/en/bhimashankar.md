@@ -24,6 +24,7 @@
       "text": "Bhima attacked the linga. Shiva appeared, defeated Bhima and stayed at the request of the gods and sages.",
       "verses": "30–54"
     }
-  ]
+  ],
+  "summary": "Bhima took the king’s possessions and had him locked in an isolated cell. The king made a sacred image of Shiva from earth and began to worship. When Bhima saw the image, he threatened the king and told him to remove it. The king said he would never give up his devotion to Shiva. Bhima struck at the earthen image with a sword. Shiva appeared from it and broke the sword. The fighting alarmed the gods and sages. Narada appealed to Shiva to end it, and Shiva reduced Bhima and his followers to ashes. Afterwards the gods and sages asked Shiva to stay for the good of the people. The story says he accepted their request and remained there as Bhimashankara."
 }
 ---

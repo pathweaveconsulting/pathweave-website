@@ -20,6 +20,7 @@
       "text": "On Brahma's advice, Chandra went to Prabhasa to worship Shiva. Shiva gave him a cycle of waning and waxing and remained there as Somnath.",
       "verses": "32–51"
     }
-  ]
+  ],
+  "summary": "Daksha gave his daughters in marriage to Chandra, the Moon. Chandra cared most for Rohini, and her sisters went to their father in distress. Daksha asked Chandra to change his ways. He did not, so Daksha cursed him, and the Moon began to waste away. Brahma advised the gods to take Chandra to Prabhasa to worship Shiva. The gods and sages brought him there, invoked sacred waters and worshipped Shiva in an image made of earth. Chandra kept up his worship for six months. Shiva appeared and gave him a boon. The Moon would grow smaller each day for one fortnight and larger each day for the next. At the gods’ request Shiva stayed in Prabhasa as Someshvara, the name associated here with Somnath."
 }
 ---

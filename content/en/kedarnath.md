@@ -20,6 +20,7 @@
       "text": "The chapter says that Shiva stayed in the Himalaya as Kedareshvara, where gods and sages worshipped him.",
       "verses": "9–12"
     }
-  ]
+  ],
+  "summary": "Nara and Narayana worshipped Shiva for a long time. Pleased with their devotion, Shiva offered them a boon. They thought of the people who would come after them. They asked him to stay in his own form and accept the worship of his devotees. Shiva agreed and remained at Kedara in the Himalaya. There he was known as Kedareshvara. The chapter calls this form a Jyotirlinga, a sacred image of Shiva associated with light. Gods and sages worshipped him there, as did the people of Badarikashrama. The chapter presents Kedara as a place where devotees can turn to Shiva in distress. In this account, the shrine begins with two worshippers asking that Shiva’s presence be available to others who come there."
 }
 ---

@@ -20,6 +20,7 @@
       "text": "Shiva appeared from the ground as Mahakala and defeated Dushana. At the devotees' request he stayed there.",
       "verses": "36–50"
     }
-  ]
+  ],
+  "summary": "Dushana marched on Avanti and ordered Shiva’s worshippers to abandon their rites. His followers surrounded the city. The worshippers continued to meditate even as people nearby called out for help. They had no army or weapons to defend themselves, so they turned to Shiva. They worshipped him in an image made of earth. As Dushana prepared to kill them, the ground beside the image opened with a loud noise. Shiva rose from the opening as Mahakala and defeated Dushana. The other gods arrived, and the worshippers praised Shiva. He asked what they wanted. They asked him for release from worldly existence and begged him to stay there to protect people who came to him. In the story, Shiva remained at that spot as Mahakaleshvara."
 }
 ---
