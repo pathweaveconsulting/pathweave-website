@@ -69,3 +69,16 @@ The static HTML audit checked all 16 generated pages for one H1, heading order, 
 ## Somnath follow-up checks
 
 The Shree Somnath Trust calendar lists Mahashivratri and Kartik Purnima. The festival list keeps their names without calendar dates. The Trust calendar lists Somnath Sthapnadin on 11 May in multiple years. It is shown in History records as a temple anniversary, separately from the Press Information Bureau's dated 1951 consecration record.
+
+### Somnath episode and Sanskrit audit
+
+| Claim group | Shastri, Koti Rudra Samhita chapter 14 | Editorial finding |
+| --- | --- | --- |
+| Marriage, preference for Rohini, sisters' appeal, Daksha's requests and curse | 5–19 | The source supports the summary and the curse episode. |
+| Brahma's advice and journey to Prabhasa | 33–36 | Brahma directs Chandra to go with the gods. The gods and sages take him to Prabhasa. |
+| Sacred waters and earthen image | 36–37 | The grouped verses explicitly attribute invocation of the rivers and worship of the earthen image to the gods and sages. |
+| Chandra's worship after their departure | 38–40 | The group departs, and Chandra's worship and penance continue for six months. |
+| Shiva's appearance and the lunar cycle | 41–45 | The cycle is described as daily waning during one fortnight and daily waxing during another. |
+| Request that Shiva stay and the name Someshvara | 46–51 | The gods and sages return and ask Shiva to remain with Uma. The translation names him Someshvara. |
+
+The story now separates the worship and the boon, distinguishes Brahma's instruction from the group's actions, and uses the name given in the translation. The Devanagari for verses 45 and 48 matches Sanskrit Wikisource revision 104311 character for character, including the danda punctuation as printed. The IAST was checked against the displayed Devanagari and now preserves the source's joined forms in `punaśca`, `sahitaśśaṃbho` and `svāminnatra`. Roman numerals and verse separators are display conventions. Print-edition alignment, Sanskrit specialist review and local verification remain pending.

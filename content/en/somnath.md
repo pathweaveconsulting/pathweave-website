@@ -13,15 +13,20 @@
     {
       "title": "Daksha's curse",
       "text": "Chandra favoured Rohini over Daksha's other daughters. When repeated appeals made no difference, Daksha cursed him to waste away.",
-      "verses": "5–20"
+      "verses": "5–19"
     },
     {
       "title": "Worship at Prabhasa",
-      "text": "On Brahma's advice, Chandra went to Prabhasa to worship Shiva. Shiva gave him a cycle of waning and waxing and remained there as Somnath.",
-      "verses": "32–51"
+      "text": "Brahma advised Chandra to go to Prabhasa with the gods and worship Shiva there. The gods and sages took him there, invoked the sacred waters of the Sarasvati and other rivers, and worshipped an earthen image of Shiva. After they left, Chandra continued to worship for six months.",
+      "verses": "33–40"
+    },
+    {
+      "title": "The Moon’s boon",
+      "text": "Shiva appeared to Chandra and granted a cycle of waning and waxing. The gods and sages returned, and asked Shiva to stay with Uma. Shiva remained at Prabhasa under the name Someshvara.",
+      "verses": "41–51"
     }
   ],
-  "summary": "Daksha gave his daughters in marriage to Chandra, the Moon. Chandra cared most for Rohini, and her sisters went to their father in distress. Daksha asked Chandra to change his ways. He did not, so Daksha cursed him, and the Moon began to waste away. Brahma advised the gods to take Chandra to Prabhasa to worship Shiva. The gods and sages brought him there, invoked sacred waters and worshipped Shiva in an image made of earth. Chandra kept up his worship for six months. Shiva appeared and gave him a boon. The Moon would grow smaller each day for one fortnight and larger each day for the next. At the gods’ request Shiva stayed in Prabhasa as Someshvara, the name associated here with Somnath.",
+  "summary": "Daksha gave his daughters in marriage to Chandra, the Moon. Chandra cared most for Rohini, and her sisters went to their father in distress. Daksha asked Chandra to change his ways. He did not, so Daksha cursed him, and the Moon began to waste away. Brahma advised Chandra to go to Prabhasa with the gods and worship Shiva. The gods and sages took him there, invoked sacred waters and worshipped an earthen image of Shiva. After they left, Chandra continued his worship for six months. Shiva appeared and granted a boon. The Moon would wane day by day in one fortnight and grow day by day in another. The gods and sages returned and asked Shiva to stay with Uma. Shiva remained there as Someshvara.",
   "correctionUrl": "https://github.com/pathweaveconsulting/pathweave-website/issues/new?title=Sthala+Purana+correction%3A+Somnath&body=Passage+or+section%3A%0A%0ASuggested+correction%3A%0A%0ASource+and+verse%3A%0A",
   "originalText": {
     "edition": "Shiva Purana, Koti Rudra Samhita, chapter 14 · Sanskrit Wikisource digital transcription, revision 104311",
@@ -32,13 +37,13 @@
       {
         "number": "45",
         "devanagari": "पक्षे च क्षीयतां चन्द्र कला ते च दिनेदिने।।\nपुनश्च वर्द्धतां पक्षे सा कला च निरंतरम् ।। ४५ ।।",
-        "iast": "pakṣe ca kṣīyatāṃ candra kalā te ca dinedine |\npunaś ca varddhatāṃ pakṣe sā kalā ca niraṃtaram || 45 ||",
+        "iast": "pakṣe ca kṣīyatāṃ candra kalā te ca dinedine |\npunaśca varddhatāṃ pakṣe sā kalā ca niraṃtaram || 45 ||",
         "gloss": "Pakṣa means fortnight, kalā means a portion of the Moon, kṣīyatām means let it wane, and varddhatām means let it grow."
       },
       {
         "number": "48",
         "devanagari": "देवदेव महादेव परमेश नमोऽस्तु ते ।।\nउमया सहितश्शंभो स्वामिन्नत्र स्थिरो भव ।। ४८ ।।",
-        "iast": "devadeva mahādeva parameśa namo’stu te |\numayā sahitaś śaṃbho svāminn atra sthiro bhava || 48 ||",
+        "iast": "devadeva mahādeva parameśa namo’stu te |\numayā sahitaśśaṃbho svāminnatra sthiro bhava || 48 ||",
         "gloss": "Namo’stu te means homage to you, umayā sahitaḥ means together with Uma, and atra sthiro bhava means stay here."
       }
     ]
