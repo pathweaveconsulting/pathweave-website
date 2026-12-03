@@ -45,3 +45,23 @@ This is an editorial reading of the linked editions and quoted material. Sanskri
 ## Somnath template
 
 The Sanskrit Wikisource transcription, revision 104311, supplies two verses. Its footer links to CC BY-SA 4.0. The transcription does not identify an underlying print edition. The IAST and glosses are editorial drafts, and alignment with a named print edition is pending verification. The festivals are drawn from Shree Somnath Trust's calendar. The dated history cites the Press Information Bureau and Tommaso Bobbio's 2023 article in the Journal of the Royal Asiatic Society. Local confirmation and Sanskrit review are pending.
+
+## Link and accessibility checks
+
+Checked 52 external URLs. 11 could not be reached. The table records results from this execution environment. A timeout, 403 or 503 leaves reachability pending verification. The Assam working-plan URL returned 404 to the checker, though a web-indexed copy was readable. Check the listed URLs again from a reader network before launch.
+
+| Result | URL | Where used |
+| --- | --- | --- |
+| The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226515.html> | permissions.md, somnath.md |
+| The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425959.html> | permissions.md, verification-report.md, src/purana-cross-checks.mjs |
+| The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/gautami-mahatmya/d/doc216332.html> | permissions.md, src/purana-cross-checks.mjs |
+| HTTP 403 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc741338.html> | permissions.md, src/purana-cross-checks.mjs |
+| HTTP 403 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc790713.html> | permissions.md, verification-report.md, src/purana-cross-checks.mjs |
+| HTTP 403 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html> | permissions.md, verification-report.md |
+| The operation was aborted due to timeout | <https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158477&id=158477&lang=1&reg=44> | permissions.md, somnath.md |
+| The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226522.html> | bhimashankar.md |
+| HTTP 404 | <https://forest.assam.gov.in/sites/default/files/swf_utility_folder/departments/pccf_lipl_in_oid_4/menu/information_and_services/kamrup_east_wp_vol-_i.pdf> | src/pilot.mjs |
+| HTTP 503 | <https://tourism.jharkhand.gov.in/how-to-reach/53/3> | src/pilot.mjs |
+| HTTP 503 | <https://uttarakhandtourism.gov.in/assets/media/Tourist-Map-Uttarakhand-UK.pdf> | src/pilot.mjs |
+
+The static HTML audit checked all 16 generated pages for one H1, heading order, named links and English document language. Somnath marks the Sanskrit passages with Devanagari and Latin-script language tags. Measured text and link combinations in the site theme ranged from 6.55:1 to 13.86:1. Runtime screen-reader testing is pending.
