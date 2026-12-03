@@ -41,3 +41,7 @@ This is an editorial reading of the linked editions and quoted material. Sanskri
 | Trimbakeshwar / Gautami Mahatmya, Vinayaka and Gautama | Jaya takes the form of a cow, falls after Gautama stops her with grass, and Vinayaka tells Gautama to bring water from Shiva's hair. | Verified. | Reference label now identifies Wisdomlib. |
 | Trimbakeshwar / Gautami Mahatmya, Descent of Gautami | Shiva appears, Gautama requests Shiva's presence wherever the river flows, and Gautama leads Ganga to Brahmagiri. | Verified. | Reference label now identifies Wisdomlib. |
 | Rameshwaram / Setu Mahatmya | Rama sends Hanuman for a linga and the sages ask Rama to install one Sita made from sand. | Verified. | Range ends where the installation account ends, before the following boon. |
+
+## Somnath template
+
+The Sanskrit Wikisource transcription, revision 104311, supplies two verses. Its footer links to CC BY-SA 4.0. The transcription does not identify an underlying print edition. The IAST and glosses are editorial drafts, and alignment with a named print edition is pending verification. The festivals are drawn from Shree Somnath Trust's calendar. The dated history cites the Press Information Bureau and Tommaso Bobbio's 2023 article in the Journal of the Royal Asiatic Society. Local confirmation and Sanskrit review are pending.

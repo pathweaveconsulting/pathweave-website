@@ -13,6 +13,14 @@ export const collections = {
       correctionUrl: z.string().url(),
       reviewer: z.string().min(1).nullable(),
       source: z.object({ title: z.string().min(1), url: z.string().url() }),
+      originalText: z.object({
+        edition: z.string().min(1), url: z.string().url(), license: z.string().min(1), licenseUrl: z.string().url(),
+        verses: z.array(z.object({
+          number: z.string().regex(/^[1-9]\d*$/), devanagari: z.string().min(1), iast: z.string().min(1), gloss: z.string().min(1)
+        })).min(2).max(3)
+      }).optional(),
+      festivals: z.array(z.object({ name: z.string().min(1), source: z.string().min(1), url: z.string().url() })).min(1).optional(),
+      history: z.array(z.object({ date: z.string().min(1), text: z.string().min(1), source: z.string().min(1), url: z.string().url() })).min(1).optional(),
       episodes: z.array(z.object({
         title: z.string().min(1), text: z.string().min(1), verses: z.string().min(1),
         source: z.object({ title: z.string().min(1), url: z.string().url() }).optional()

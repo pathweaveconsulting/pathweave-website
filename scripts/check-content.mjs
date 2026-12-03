@@ -22,6 +22,26 @@ for (const file of files) {
     const temple = JSON.parse(match[1]);
     if (!hasUrl(temple.source?.url)) failures.push(`${file}: Missing or invalid source URL`);
     if (!hasStatus(temple.status)) failures.push(`${file}: Missing review status`);
+    if (temple.slug === 'somnath' && (!temple.originalText || !temple.festivals || !temple.history)) {
+      failures.push(`${file}: Somnath requires original text, festivals and dated history`);
+    }
+    if (temple.originalText) {
+      const { edition, url, license, licenseUrl, verses } = temple.originalText;
+      if (!hasStatus(edition) || !hasStatus(license) || !hasUrl(url) || !hasUrl(licenseUrl)) {
+        failures.push(`${file}: Original text needs a named edition and licence with links`);
+      }
+      if (!Array.isArray(verses) || verses.length < 2 || verses.length > 3 ||
+          verses.some(v => !/^[1-9]\d*$/.test(v.number) || ![v.devanagari, v.iast, v.gloss].every(hasStatus)) ||
+          new Set(verses.map(v => v.number)).size !== verses.length) {
+        failures.push(`${file}: Supply two or three distinct numbered verses with Devanagari, IAST and gloss`);
+      }
+    }
+    for (const [field, keys] of [['festivals', ['name', 'source']], ['history', ['date', 'text', 'source']]]) {
+      if (temple[field] !== undefined && (!Array.isArray(temple[field]) || !temple[field].length ||
+          temple[field].some(item => !hasUrl(item.url) || !keys.every(key => hasStatus(item[key]))))) {
+        failures.push(`${file}: Invalid ${field} entries or source links`);
+      }
+    }
     if (!Array.isArray(temple.episodes) || temple.episodes.length === 0) {
       failures.push(`${file}: Missing episodes and verse anchors`);
       continue;
