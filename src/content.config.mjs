@@ -10,6 +10,7 @@ export const collections = {
       location: z.string().min(1),
       summary: z.string().trim().min(1),
       status: z.string().min(1),
+      correctionUrl: z.string().url(),
       reviewer: z.string().min(1).nullable(),
       source: z.object({ title: z.string().min(1), url: z.string().url() }),
       episodes: z.array(z.object({

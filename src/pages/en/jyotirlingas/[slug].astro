@@ -31,6 +31,6 @@ const isKedara = t.slug === 'kedarnath';
 <section><h2>Festivals</h2><p>Festival details await local verification.</p></section>
 {parallels.length > 0 && <section><h2>Skanda and Brahma Purana cross-checks</h2><div class="grid"><div class="panel"><h3>Shiva Purana account</h3><p>{t.episodes.map(e => e.text).join(' ')}</p><a href={t.source.url}>{t.source.title}</a></div>{parallels.map(p => <div class="panel"><h3>{p.type}</h3><p>{p.finding}</p><a href={p.url}>{p.citation}</a></div>)}</div><p class="status">Editorial cross-check · Sanskrit and local sign-off pending.</p></section>}
 <section><h2>Sources and review status</h2><ul><li><a href={t.source.url}>{t.source.title}</a> · chapter and verse numbering follow the linked reference edition.</li><li><a href={stotra}>Dvadasa Jyotirlinga Stotra · Shri Kashi Vishwanath Temple</a></li></ul><p>{t.status}. Named reviewer: {t.reviewer ?? 'pending'}. The English text is an AI-assisted paraphrase from the cited reference. See the <a href="/en/editorial/">editorial policy</a> for the publication gate.</p></section>
-<section><h2>Related temples</h2><ul>{related.map(r=><li><a href={'/en/jyotirlingas/'+r.slug+'/'}>{r.title}</a></li>)}</ul></section>
+<section><h2>Related temples</h2><p><a href={t.correctionUrl}>Suggest a correction</a></p><ul>{related.map(r=><li><a href={'/en/jyotirlingas/'+r.slug+'/'}>{r.title}</a></li>)}</ul></section>
 </article>
 </Shell>

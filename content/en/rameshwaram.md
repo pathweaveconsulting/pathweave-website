@@ -21,6 +21,7 @@
       "verses": "24–40"
     }
   ],
-  "summary": "Rama reached the sea on his journey towards Lanka. He wondered how his army would cross the water. When he asked for a drink, the monkeys brought him water. As he was about to drink, he thought about how he had yet to see Shiva. In this telling, Rama drinks the water and then worships Shiva in an image made from earth. He asks Shiva for help in the struggle against Ravana. Shiva appears and tells Rama to ask for a boon. Rama asks for victory and receives Shiva’s blessing. He then asks Shiva to remain at that place for the benefit of people. The chapter says Shiva granted his request and took the form of the sacred image named Rameshvara."
+  "summary": "Rama reached the sea on his journey towards Lanka. He wondered how his army would cross the water. When he asked for a drink, the monkeys brought him water. As he was about to drink, he thought about how he had yet to see Shiva. In this telling, Rama drinks the water and then worships Shiva in an image made from earth. He asks Shiva for help in the struggle against Ravana. Shiva appears and tells Rama to ask for a boon. Rama asks for victory and receives Shiva’s blessing. He then asks Shiva to remain at that place for the benefit of people. The chapter says Shiva granted his request and took the form of the sacred image named Rameshvara.",
+  "correctionUrl": "https://github.com/pathweaveconsulting/pathweave-website/issues/new?title=Sthala+Purana+correction%3A+Rameshwaram&body=Passage+or+section%3A%0A%0ASuggested+correction%3A%0A%0ASource+and+verse%3A%0A"
 }
 ---
