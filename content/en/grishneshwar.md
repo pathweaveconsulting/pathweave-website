@@ -13,12 +13,12 @@
     {
       "title": "Ghushma keeps worshipping",
       "text": "Sudeha killed Ghushma's son and put him in the lake. Ghushma continued her daily worship and found her son alive at the water's edge.",
-      "verses": "7–33"
+      "verses": "11–33"
     },
     {
       "title": "Ghushma asks for mercy",
       "text": "Shiva appeared. Ghushma asked him to spare Sudeha and to remain at the site. The account names the shrine for Ghushma.",
-      "verses": "34–end"
+      "verses": "34–50"
     }
   ]
 }

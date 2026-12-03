@@ -13,12 +13,12 @@
     {
       "title": "Rama pauses at the sea",
       "text": "On the way to Lanka, Rama paused by the ocean. He drank the water brought to him and then worshipped an earthen image of Shiva.",
-      "verses": "1–23"
+      "verses": "8–23"
     },
     {
       "title": "Rama asks Shiva to stay",
       "text": "Rama sought Shiva's blessing. At Rama's request Shiva remained there as Rameshvara.",
-      "verses": "24–end"
+      "verses": "24–40"
     }
   ]
 }

@@ -18,7 +18,7 @@
     {
       "title": "Shiva intervenes",
       "text": "Shiva appeared from the ground as Mahakala and defeated Dushana. At the devotees' request he stayed there.",
-      "verses": "36–end"
+      "verses": "36–50"
     }
   ]
 }

@@ -13,12 +13,12 @@
     {
       "title": "Gautama asks for the Ganga",
       "text": "When Shiva appeared to Gautama, the sage asked him to bring the Ganga to that place for the good of others.",
-      "verses": "1–22"
+      "verses": "18–23"
     },
     {
       "title": "The river and the shrine",
       "text": "The Ganga agreed to remain if Shiva stayed with her. The chapter ties the river Gautami and the shrine of Tryambaka to this request.",
-      "verses": "23–end"
+      "verses": "30–54"
     }
   ]
 }

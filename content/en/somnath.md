@@ -18,7 +18,7 @@
     {
       "title": "Worship at Prabhasa",
       "text": "On Brahma's advice, Chandra went to Prabhasa to worship Shiva. Shiva gave him a cycle of waning and waxing and remained there as Somnath.",
-      "verses": "32–55"
+      "verses": "32–51"
     }
   ]
 }

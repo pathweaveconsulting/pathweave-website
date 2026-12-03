@@ -22,7 +22,7 @@
     {
       "title": "Shiva protects the devotee",
       "text": "Bhima attacked the linga. Shiva appeared, defeated Bhima and stayed at the request of the gods and sages.",
-      "verses": "30–end"
+      "verses": "30–54"
     }
   ]
 }
