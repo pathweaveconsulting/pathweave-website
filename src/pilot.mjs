@@ -4,8 +4,7 @@ export const contested = {
   bhimashankar: {
     wording: 'ḍākinyāṃ bhīmaśaṅkaram',
     places: [
-      ['Sahyadri, Maharashtra','The Maharashtra temple is identified as a Jyotirlinga in this parliamentary record.','https://sansad.in/getFile/loksabhaquestions/annex/185/AU159_eEtegl.pdf?source=pqals'],
-      ['Pamohi, Assam','The Assam Forest Department records that local devotees revere the site near Pamohi as a Jyotirlinga.','https://forest.assam.gov.in/sites/default/files/swf_utility_folder/departments/pccf_lipl_in_oid_4/menu/information_and_services/kamrup_east_wp_vol-_i.pdf#page=118']
+      ['Sahyadri, Maharashtra','The Maharashtra temple is identified as a Jyotirlinga in this parliamentary record.','https://sansad.in/getFile/loksabhaquestions/annex/185/AU159_eEtegl.pdf?source=pqals']
     ]
   },
   vaidyanath: {

@@ -4,7 +4,7 @@ Checked against the linked Wisdomlib presentation of the J. L. Shastri translati
 
 | Temple | Claims checked and outcome | Fix or scope |
 | --- | --- | --- |
-| Somnath | Chandra favours Rohini, ignores Daksha’s appeals, and wastes away under the curse (14.5–20). Brahma advises worship at Prabhasa, and Shiva grants waxing and waning and stays as Someshvara (14.32–51). | Verified. The web text repeats verse 38 after verse 57. |
+| Somnath | Chandra favours Rohini, ignores Daksha’s appeals, and wastes away under the curse (14.5–19). Brahma advises worship at Prabhasa (14.33–40). Shiva grants waxing and waning and stays as Someshvara (14.41–51). | Verified. The web text repeats verse 38 after verse 57. |
 | Mallikarjuna | Kumara hears the marriage news and goes to Krauncha. The emissaries fail to bring him back (15.3–12). His parents follow and stay in fiery form when he moves farther away. The account links this with Mallikarjuna (15.13–19). | Verified. The edition groups 3–4. |
 | Mahakaleshwar | Dushana threatens the worshippers, who remain in meditation (16.18–35). Shiva emerges as Mahakala, defeats Dushana, and stays at their request (16.36–50). | Verified. The edition groups 34–35. |
 | Omkareshwar | Narada compares Vindhya with Meru. Vindhya worships an earthen image (18.5–16). Shiva grants a boon and stays at the gods’ and sages’ request. Omkara and Parameshvara are described as two forms (18.17–24). | Verified. |
@@ -24,3 +24,74 @@ Checked against the linked Wisdomlib presentation of the J. L. Shastri translati
 - **Bhimashankar, Vaidyanath and Grishneshwar:** The Wisdomlib Sanskrit transcription of *Avantya Khanda*, *Avantikshetra Mahatmya* 5.1.70, names Vaijanatha in verse 76 and Ghushmeshvara and Bhimashankara in verse 77. This is a Mahakalavana pilgrimage list. No verified parallel found for the specific Jyotirlinga shrines or their origin narratives. [Sanskrit transcription](https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html)
 
 The overlap audit compared episode ranges by source URL across all twelve files. Nageshwar and Kashi had overlaps within a chapter. Bhimashankar’s intersecting numbers refer to separate chapters.
+
+## Cross-check verification
+
+This is an editorial reading of the linked editions and quoted material. Sanskrit and local review are pending.
+
+| Temple / reference | Claim checked | Result | Fix made |
+| --- | --- | --- | --- |
+| Omkareshwar / Reva Khanda | The list of pilgrimage sites extends from Omkara to the ocean. | Verified in the grouped opening verses. | Citation retained. |
+| Nageshwar / Reva Khanda Sanskrit transcription | A Nageshvara linga is named on the Narmada. | Verified as a namesake. | Citation retained. Darukavana and modern identifications stay separate. |
+| Somnath / Prabhasa Kshetra Mahatmya | The Moon installs Somanatha and invites Brahma, who gathers the sacred waters at Brahmakunda. | Verified in the installation and pool narrative. | Citation retained. |
+| Mallikarjuna / Skanda Purana Sanskrit transcription | Mallikarjuna and Bhramarambika are associated with worship at Srisaila for the success of creation. | Verified in the Sanskrit transcription. | Citation retained. Kumara's story stays with the Shiva Purana. |
+| Mahakaleshwar / Avanti Kshetra Mahatmya | Mahakalavana has several names and is praised as a pilgrimage site sacred to Shiva. | Verified in the grouped verses. | Citation retained. Dushana's story stays with the Shiva Purana. |
+| Kedarnath / Bisschop passage quoted by Whitmore | Shiva releases sacred water from his hair at Kedara. | Verified in the quotation. Direct Sanskrit alignment pending verification. | Citation now identifies Whitmore's book as the intermediary. |
+| Kashi Vishwanath / Kashi Khanda | Vishveshvara is associated with liberation, Manikarnika is praised, and the linga emerges on its own. | Verified. The web edition prints an editorial bracket before verse 54 with a repeated 55 label. The emergence claim is in the narrative verse 55. | Range begins at verse 42, where liberation is first mentioned in the checked extract. |
+| Trimbakeshwar / Gautami Mahatmya, Vinayaka and Gautama | Jaya takes the form of a cow, falls after Gautama stops her with grass, and Vinayaka tells Gautama to bring water from Shiva's hair. | Verified. | Reference label now identifies Wisdomlib. |
+| Trimbakeshwar / Gautami Mahatmya, Descent of Gautami | Shiva appears, Gautama requests Shiva's presence wherever the river flows, and Gautama leads Ganga to Brahmagiri. | Verified. | Reference label now identifies Wisdomlib. |
+| Rameshwaram / Setu Mahatmya | Rama sends Hanuman for a linga and the sages ask Rama to install one Sita made from sand. | Verified. | Range ends where the installation account ends, before the following boon. |
+
+## Somnath template
+
+The Sanskrit Wikisource transcription, revision 104311, supplies two verses. Its footer links to CC BY-SA 4.0. The transcription does not identify an underlying print edition. The IAST and glosses are editorial drafts, and alignment with a named print edition is pending verification. The festivals are drawn from Shree Somnath Trust's calendar. The dated history cites the Press Information Bureau and Tommaso Bobbio's 2023 article in the Journal of the Royal Asiatic Society. Local confirmation and Sanskrit review are pending.
+
+## Link and accessibility checks
+
+Checked 52 external URLs. 11 could not be reached. The table records results from this execution environment. A timeout, 403 or 503 leaves reachability pending verification. The retired URL is omitted from the tables below. Check the listed URLs again from a reader network before launch.
+
+| Result | URL | Where used |
+| --- | --- | --- |
+| The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226515.html> | permissions.md, somnath.md |
+| The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425959.html> | permissions.md, verification-report.md, src/purana-cross-checks.mjs |
+| The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/gautami-mahatmya/d/doc216332.html> | permissions.md, src/purana-cross-checks.mjs |
+| HTTP 403 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc741338.html> | permissions.md, src/purana-cross-checks.mjs |
+| HTTP 403 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc790713.html> | permissions.md, verification-report.md, src/purana-cross-checks.mjs |
+| HTTP 403 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html> | permissions.md, verification-report.md |
+| The operation was aborted due to timeout | <https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158477&id=158477&lang=1&reg=44> | permissions.md, somnath.md |
+| The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226522.html> | bhimashankar.md |
+| HTTP 503 | <https://tourism.jharkhand.gov.in/how-to-reach/53/3> | src/pilot.mjs |
+| HTTP 503 | <https://uttarakhandtourism.gov.in/assets/media/Tourist-Map-Uttarakhand-UK.pdf> | src/pilot.mjs |
+
+The static HTML audit checked all 16 generated pages for one H1, heading order, named links and English document language. Somnath marks the Sanskrit passages with Devanagari and Latin-script language tags. Measured text and link combinations in the site theme ranged from 6.55:1 to 13.86:1. Runtime screen-reader testing is pending.
+
+## Somnath follow-up checks
+
+The Shree Somnath Trust calendar lists Mahashivratri and Kartik Purnima. The festival list keeps their names without calendar dates. The Trust calendar lists Somnath Sthapnadin on 11 May in multiple years. It is shown in History records as a temple anniversary, separately from the Press Information Bureau's dated 1951 consecration record.
+
+### Somnath episode and Sanskrit audit
+
+| Claim group | Shastri, Koti Rudra Samhita chapter 14 | Editorial finding |
+| --- | --- | --- |
+| Marriage, preference for Rohini, sisters' appeal, Daksha's requests and curse | 5–19 | The source supports the summary and the curse episode. |
+| Brahma's advice and journey to Prabhasa | 33–36 | Brahma directs Chandra to go with the gods. The gods and sages take him to Prabhasa. |
+| Sacred waters and earthen image | 36–37 | The grouped verses explicitly attribute invocation of the rivers and worship of the earthen image to the gods and sages. |
+| Chandra's worship after their departure | 38–40 | The group departs, and Chandra's worship and penance continue for six months. |
+| Shiva's appearance and the lunar cycle | 41–45 | The cycle is described as daily waning during one fortnight and daily waxing during another. |
+| Request that Shiva stay and the name Someshvara | 46–51 | The gods and sages return and ask Shiva to remain with Uma. The translation names him Someshvara. |
+
+The story now separates the worship and the boon, distinguishes Brahma's instruction from the group's actions, and uses the name given in the translation. The Devanagari for verses 45 and 48 matches Sanskrit Wikisource revision 104311 character for character, including the danda punctuation as printed. The IAST was checked against the displayed Devanagari and now preserves the source's joined forms in `punaśca`, `sahitaśśaṃbho` and `svāminnatra`. Roman numerals and verse separators are display conventions. Print-edition alignment, Sanskrit specialist review and local verification remain pending.
+
+## Browser-style link recheck
+
+Checked 52 external URLs. 1 hard failures and 5 blocked or pending. The checker retries HTTP 403 and timed-out requests once. It classifies 404, 410 and DNS name failures as hard failures. Blocks and transient access failures stay pending. Indexed copies establish what a source says, while reader reachability remains a separate check.
+
+| Classification | Result | Attempts | URL | Manual recheck |
+| --- | --- | --- | --- | --- |
+| blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc741338.html> | Sanskrit passage opened and read in indexed copy. Reader access pending. |
+| blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc790713.html> | Sanskrit passage opened and read in indexed copy. Reader access pending. |
+| blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html> | Avanti Sanskrit text opened and read in indexed copy. Reader access pending. |
+| blocked or pending | HTTP 503 | 1 | <https://tourism.jharkhand.gov.in/how-to-reach/53/3> | Direct hand-open did not return the article. Reader access pending verification. |
+| blocked or pending | HTTP 503 | 1 | <https://uttarakhandtourism.gov.in/assets/media/Tourist-Map-Uttarakhand-UK.pdf> | Direct hand-open returned a page without the cited PDF text. Reader access pending verification. |
+
+The Assam identification was removed from the Bhimashankar panel pending a scholarly or textual source. Reviewers should be asked whether to add it.
