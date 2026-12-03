@@ -15,7 +15,7 @@ Notices below are transcribed from the linked sources where visible. “Not stat
 | Shri Kashi Vishwanath Temple, Dvadasa Jyotirlinga Stotra page | Not stated; direct page check pending verification | Link and short Sanskrit location phrases | Recheck the page and confirm wording against a named edition. |
 | Peter Bisschop, early Skandapurana translation, p. 66, as quoted by Luke Whitmore in Mountain, Water, Rock, God, pp. 60–61 | Bisschop: not stated in the excerpt. Whitmore volume: “This work is licensed under a Creative Commons CC-BY-NC-ND license.” | Paraphrase and link to Whitmore, no translation quotation | Verify the wording against Bisschop's edition directly. |
 | Lok Sabha, Bhimashankar ASI parliamentary answer | Not stated | Paraphrase and link for the Sahyadri identification | Confirm local attribution before launch. |
-| Assam Forest Department, Kamrup East working plan | Not stated | Paraphrase and link for the Pamohi tradition | Confirm local attribution before launch. |
+| Assam Government, 2019–20 budget speech appendix | Not stated | Paraphrase and link for the Pamohi listing | Confirm local attribution before launch. |
 | Jharkhand Tourism, Deoghar account | Not stated; direct page check pending verification | Paraphrase and link for Deoghar | Recheck the page and confirm local attribution. |
 | National Sanskrit University, Twelve Jyotirlingas teaching material | Not stated | Paraphrase and link for the Parli identification | Confirm cited terminology and local attribution. |
 | Devbhumi Dwarka district, Nageshwar temple page | Not stated | Paraphrase and link for Dwarka | Confirm the local attribution before launch. |
