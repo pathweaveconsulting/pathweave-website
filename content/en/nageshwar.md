@@ -11,14 +11,28 @@
   },
   "episodes": [
     {
-      "title": "A prisoner calls to Shiva",
-      "text": "Supriya, a devotee of Shiva, was threatened by his captors. He called on Shiva for help.",
-      "verses": "1–9"
+      "title": "Supriya in prison",
+      "text": "Captives were held in the city. Their leader, a Vaishya named Supriya, continued his worship of Shiva in prison.",
+      "verses": "41–44",
+      "source": {
+        "title": "Shiva Purana · Koti Rudra Samhita, chapter 29",
+        "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226530.html"
+      }
     },
     {
-      "title": "Shiva appears in Darukavana",
-      "text": "Shiva appeared and protected his devotee. The chapter connects his decision to remain in the forest with the shrine of Nageshwar.",
-      "verses": "10–end"
+      "title": "Daruka confronts the devotee",
+      "text": "After an attendant reported seeing Shiva, Daruka, king of the demons, questioned the devotee and ordered his death. The devotee called on Shiva, who appeared and saved him.",
+      "verses": "1–13"
+    },
+    {
+      "title": "Shiva and Parvati stay",
+      "text": "Daruka’s counterpart Darukā asked Parvati to protect her people. Shiva said he would remain to protect his devotees. The chapter names Shiva as Nageshvara and the goddess as Nageshvari.",
+      "verses": "17–32"
+    },
+    {
+      "title": "A later devotee",
+      "text": "Shiva foretold that Virasena, son of Mahasena, would see him. After Virasena’s long worship, Shiva told him how to reach the shrine.",
+      "verses": "29–42"
     }
   ]
 }

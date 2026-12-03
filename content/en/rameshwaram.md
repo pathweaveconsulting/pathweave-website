@@ -12,7 +12,7 @@
   "episodes": [
     {
       "title": "Rama pauses at the sea",
-      "text": "On the way to Lanka, Rama paused by the ocean. Before drinking the water brought to him, he worshipped Shiva with a linga made of earth.",
+      "text": "On the way to Lanka, Rama paused by the ocean. He drank the water brought to him and then worshipped an earthen image of Shiva.",
       "verses": "1–23"
     },
     {

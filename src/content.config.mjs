@@ -12,7 +12,8 @@ export const collections = {
       reviewer: z.string().min(1).nullable(),
       source: z.object({ title: z.string().min(1), url: z.string().url() }),
       episodes: z.array(z.object({
-        title: z.string().min(1), text: z.string().min(1), verses: z.string().min(1)
+        title: z.string().min(1), text: z.string().min(1), verses: z.string().min(1),
+        source: z.object({ title: z.string().min(1), url: z.string().url() }).optional()
       })).min(2)
     })
   })

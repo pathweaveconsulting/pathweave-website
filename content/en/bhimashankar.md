@@ -12,8 +12,12 @@
   "episodes": [
     {
       "title": "Worship in captivity",
-      "text": "Bhima held a king captive. The king continued to worship Shiva through a linga made of earth.",
-      "verses": "1–29"
+      "text": "Bhima seized the king’s possessions and had him imprisoned. In his cell, the king made an earthen image of Shiva and began to worship.",
+      "verses": "39–42",
+      "source": {
+        "title": "Shiva Purana · Koti Rudra Samhita, chapter 20",
+        "url": "https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226521.html"
+      }
     },
     {
       "title": "Shiva protects the devotee",

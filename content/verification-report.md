@@ -1,0 +1,18 @@
+# Jyotirlinga editorial verification
+
+Checked against the linked Wisdomlib presentation of the J. L. Shastri translation. Chapter numbers below are for the Koti Rudra Samhita. This is an editorial source check. Sanskrit and local review are pending.
+
+| Temple | Claims checked and outcome | Fix or scope |
+| --- | --- | --- |
+| Somnath | Chandra favours Rohini, ignores Daksha’s appeals, and wastes away under the curse (14.5–20). Brahma advises worship at Prabhasa, and Shiva grants waxing and waning and stays as Someshvara (14.32–51). | Verified. The web text repeats verse 38 after verse 57. |
+| Mallikarjuna | Kumara hears the marriage news and goes to Krauncha. The emissaries fail to bring him back (15.3–12). His parents follow and stay in fiery form when he moves farther away. The account links this with Mallikarjuna (15.13–19). | Verified. The edition groups 3–4. |
+| Mahakaleshwar | Dushana threatens the worshippers, who remain in meditation (16.18–35). Shiva emerges as Mahakala, defeats Dushana, and stays at their request (16.36–50). | Verified. The edition groups 34–35. |
+| Omkareshwar | Narada compares Vindhya with Meru. Vindhya worships an earthen image (18.5–16). Shiva grants a boon and stays at the gods’ and sages’ request. Omkara and Parameshvara are described as two forms (18.17–24). | Verified. |
+| Kedarnath | Nara and Narayana worship and ask Shiva to stay (19.2–8). Shiva remains as Kedareshvara, worshipped by gods and sages (19.9–12). | Verified. Later numbering runs 23, 24, 23, 26. |
+| Bhimashankar | Bhima imprisons the king, who worships an earthen image (20.39–42). Bhima strikes at the image, Shiva appears and destroys him, and the gods and sages ask Shiva to stay (21.30–54). | Captivity needs chapter 20. Added an episode-specific source. Chapter 21 groups 26–27. |
+| Kashi Vishwanath | Shiva holds Kashi on his trident during dissolution and replaces it at creation (22.22–24). Avimukta is installed there and associated with liberation (22.19–27). | Verified. The edition groups 2–3, 5–6 and 9–10. |
+| Trimbakeshwar | Gautama requests Ganga for the good of the worlds (26.18–23). Ganga asks Shiva to stay, both stay, and the river and linga are named Gautami and Tryambaka (26.30–54). | Verified. The edition groups 21–22, 36–37, 44–45 and 47–48. |
+| Vaidyanath | Ravana performs penance, offers his heads, has them restored and receives permission to carry the linga (28.3–16). A cowherd sets it down and the gods consecrate it (28.17–25). | Verified. The edition groups 3–4, 8–9 and 19–21. |
+| Nageshwar | The captive’s name Supriya is explicit in 29.42 and 29.50. Chapter 30 calls him the Vaishya, names Daruka as the demon king, and tells how Shiva saves the devotee (30.1–13). Parvati responds to Darukā, the female figure, and the deities stay (30.17–32). Virasena is a distinct, later character (30.29–42). | Kept Supriya with a chapter 29 anchor. Added Daruka, distinguished Darukā and Virasena. Chapter 30 groups 12–13, 29–30 and 36–39 and omits punctuation after 26. |
+| Rameshwaram | Rama reaches the shore and drinks before worship in the linked rendering (31.8–23). He asks for victory, then asks Shiva to stay as Rameshvara (31.24–40). | Corrected the order explicitly stated at verse 21. The edition groups 8–9, 11–13 and 30–31. |
+| Grishneshwar | Sudeha kills Ghushma’s son and casts his remains into the lake. Ghushma continues worship and sees him alive (33.11–33). Shiva appears, Ghushma pleads for Sudeha and asks him to remain, and he takes the form named Ghushmesha (33.34–50). | Verified. The edition groups 16–17 and 27–29. |
