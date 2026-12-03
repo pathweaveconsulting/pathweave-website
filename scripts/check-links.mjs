@@ -35,26 +35,45 @@ for (const panel of Object.values(contested)) {
 }
 for (const entry of Object.values(crossChecks).flat()) add(entry.url, 'src/purana-cross-checks.mjs');
 
-async function check([url, sources]) {
-  let result;
+const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+
+async function request(url) {
   try {
-    const response = await fetch(url, { redirect: 'follow', signal: AbortSignal.timeout(12000) });
-    result = response.ok ? null : `HTTP ${response.status}`;
-    await response.body?.cancel();
+    const response = await fetch(url, {
+      redirect: 'follow',
+      headers: { 'User-Agent': USER_AGENT },
+      signal: AbortSignal.timeout(12000)
+    });
+    response.body?.cancel().catch(() => {});
+    if (response.ok) return null;
+    const hard = response.status === 404 || response.status === 410;
+    return { category: hard ? 'hard failure' : 'blocked or pending', reason: `HTTP ${response.status}`, retry: response.status === 403 };
   } catch (error) {
-    result = error.cause?.code ?? error.message;
+    const code = error.cause?.code ?? error.code;
+    const timeout = error.name === 'TimeoutError' || code === 'UND_ERR_CONNECT_TIMEOUT' || code === 'ETIMEDOUT';
+    const hard = code === 'ENOTFOUND' || code === 'EAI_NONAME';
+    return { category: hard ? 'hard failure' : 'blocked or pending', reason: timeout ? 'timeout' : code ?? error.message, retry: timeout };
   }
-  return result ? { url, sources: [...sources].join(', '), result } : null;
+}
+
+async function check([url, sources]) {
+  const first = await request(url);
+  if (!first) return null;
+  const result = first.retry ? await request(url) : first;
+  if (!result) return null;
+  return { ...result, url, sources: [...sources].join(', '), attempts: first.retry ? 2 : 1 };
 }
 
 const entries = [...links];
-let failures = 0;
+let hard = 0;
+let pending = 0;
 for (let start = 0; start < entries.length; start += 8) {
   const results = await Promise.all(entries.slice(start, start + 8).map(check));
   for (const failure of results.filter(Boolean)) {
-    failures++;
-    console.error(`${failure.result}\t${failure.url}\t${failure.sources}`);
+    if (failure.category === 'hard failure') hard++;
+    else pending++;
+    console.error(`${failure.category}\t${failure.reason}\t${failure.attempts}\t${failure.url}\t${failure.sources}`);
   }
 }
-console.log(`Checked ${links.size} external URLs. ${failures} could not be reached.`);
-if (failures) process.exitCode = 1;
+console.log(`Checked ${links.size} external URLs. ${hard} hard failures and ${pending} blocked or pending.`);
+if (hard || pending) process.exitCode = 1;

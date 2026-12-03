@@ -82,3 +82,16 @@ The Shree Somnath Trust calendar lists Mahashivratri and Kartik Purnima. The fes
 | Request that Shiva stay and the name Someshvara | 46–51 | The gods and sages return and ask Shiva to remain with Uma. The translation names him Someshvara. |
 
 The story now separates the worship and the boon, distinguishes Brahma's instruction from the group's actions, and uses the name given in the translation. The Devanagari for verses 45 and 48 matches Sanskrit Wikisource revision 104311 character for character, including the danda punctuation as printed. The IAST was checked against the displayed Devanagari and now preserves the source's joined forms in `punaśca`, `sahitaśśaṃbho` and `svāminnatra`. Roman numerals and verse separators are display conventions. Print-edition alignment, Sanskrit specialist review and local verification remain pending.
+
+## Browser-style link recheck
+
+Checked 52 external URLs. 1 hard failures and 5 blocked or pending. The checker retries HTTP 403 and timed-out requests once. It classifies 404, 410 and DNS name failures as hard failures. Blocks and transient access failures stay pending. Indexed copies establish what a source says, while reader reachability remains a separate check.
+
+| Classification | Result | Attempts | URL | Manual recheck |
+| --- | --- | --- | --- | --- |
+| blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc741338.html> | Sanskrit passage opened and read in indexed copy. Reader access pending. |
+| blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc790713.html> | Sanskrit passage opened and read in indexed copy. Reader access pending. |
+| blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html> | Avanti Sanskrit text opened and read in indexed copy. Reader access pending. |
+| hard failure | HTTP 404 | 2 | <https://forest.assam.gov.in/sites/default/files/swf_utility_folder/departments/pccf_lipl_in_oid_4/menu/information_and_services/kamrup_east_wp_vol-_i.pdf> | Direct hand-open failed. The previously indexed copy does not resolve the live 404. |
+| blocked or pending | HTTP 503 | 1 | <https://tourism.jharkhand.gov.in/how-to-reach/53/3> | Direct hand-open did not return the article. Reader access pending verification. |
+| blocked or pending | HTTP 503 | 1 | <https://uttarakhandtourism.gov.in/assets/media/Tourist-Map-Uttarakhand-UK.pdf> | Direct hand-open returned a page without the cited PDF text. Reader access pending verification. |
