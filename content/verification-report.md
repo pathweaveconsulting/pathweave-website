@@ -4,7 +4,7 @@ Checked against the linked Wisdomlib presentation of the J. L. Shastri translati
 
 | Temple | Claims checked and outcome | Fix or scope |
 | --- | --- | --- |
-| Somnath | Chandra favours Rohini, ignores Daksha’s appeals, and wastes away under the curse (14.5–20). Brahma advises worship at Prabhasa, and Shiva grants waxing and waning and stays as Someshvara (14.32–51). | Verified. The web text repeats verse 38 after verse 57. |
+| Somnath | Chandra favours Rohini, ignores Daksha’s appeals, and wastes away under the curse (14.5–19). Brahma advises worship at Prabhasa (14.33–40). Shiva grants waxing and waning and stays as Someshvara (14.41–51). | Verified. The web text repeats verse 38 after verse 57. |
 | Mallikarjuna | Kumara hears the marriage news and goes to Krauncha. The emissaries fail to bring him back (15.3–12). His parents follow and stay in fiery form when he moves farther away. The account links this with Mallikarjuna (15.13–19). | Verified. The edition groups 3–4. |
 | Mahakaleshwar | Dushana threatens the worshippers, who remain in meditation (16.18–35). Shiva emerges as Mahakala, defeats Dushana, and stays at their request (16.36–50). | Verified. The edition groups 34–35. |
 | Omkareshwar | Narada compares Vindhya with Meru. Vindhya worships an earthen image (18.5–16). Shiva grants a boon and stays at the gods’ and sages’ request. Omkara and Parameshvara are described as two forms (18.17–24). | Verified. |
