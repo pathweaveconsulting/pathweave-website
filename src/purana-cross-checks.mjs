@@ -60,6 +60,6 @@ export const crossChecks = {
     type: 'Distinct installation account',
     citation: 'Skanda Purana · Brahma Khanda · Setu Mahatmya 44.95–114 (G. V. Tagare translation)',
     url: skanda + 'doc423612.html',
-    finding: 'Rama sends Hanuman to Kailasa for a linga. As the auspicious time draws to a close, the sages ask Rama to install the sand linga Sita has made. This account gives Sita a role distinct from the Shiva Purana account, where Rama makes an earthen linga himself.'
+    finding: 'Rama sends Hanuman to Kailasa for a linga. As the auspicious time draws to a close, the sages ask Rama to install the sand linga Sita has made. This account gives Sita a role distinct from the Shiva Purana account, where Rama worships an earthen linga at the shore.'
   }]
 };

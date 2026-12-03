@@ -26,7 +26,7 @@
     },
     {
       "title": "Shiva and Parvati stay",
-      "text": "Daruka’s counterpart Darukā asked Parvati to protect her people. Shiva said he would remain to protect his devotees. The chapter names Shiva as Nageshvara and the goddess as Nageshvari.",
+      "text": "Darukā, a female demon, asked Parvati to protect her people. Shiva said he would remain to protect his devotees. The chapter names Shiva as Nageshvara and the goddess as Nageshvari.",
       "verses": "17–32"
     },
     {
