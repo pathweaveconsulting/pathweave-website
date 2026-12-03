@@ -2,6 +2,19 @@ const skanda = 'https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/';
 const gautami = 'https://www.wisdomlib.org/hinduism/book/gautami-mahatmya/d/';
 
 export const crossChecks = {
+  omkareshwar: [{
+    type: 'Sacred geography',
+    citation: 'Skanda Purana · Avantya Khanda · Reva Khanda 230.1–10 (G. V. Tagare translation)',
+    url: skanda + 'doc425959.html',
+    finding: 'The pilgrimage list begins at Omkara and extends along the river towards the ocean. The account of Vindhya and the two forms of Shiva remains sourced to the Shiva Purana.'
+  }],
+  nageshwar: [{
+    type: 'Same name in a different sacred geography',
+    citation: 'Skanda Purana · Reva Khanda 5.3.99.16 (linked Sanskrit transcription)',
+    url: 'https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc790713.html',
+    finding: 'The verse names a Nageshvara linga on the Narmada. The Shiva Purana account places its narrative in Darukavana. The shared name alone does not connect the Narmada site to any claimant in the location panel.'
+  }],
+
   somnath: [{
     type: 'Related installation tradition',
     citation: 'Skanda Purana · Prabhasa Khanda · Prabhasa Kshetra Mahatmya 147.1–6 (G. V. Tagare translation)',
@@ -47,6 +60,6 @@ export const crossChecks = {
     type: 'Distinct installation account',
     citation: 'Skanda Purana · Brahma Khanda · Setu Mahatmya 44.95–114 (G. V. Tagare translation)',
     url: skanda + 'doc423612.html',
-    finding: 'Rama sends Hanuman to Kailasa for a linga. As the auspicious time draws to a close, the sages ask Rama to install the sand linga Sita has made. This account gives Sita a role distinct from the Shiva Purana account, where Rama makes an earthen linga himself.'
+    finding: 'Rama sends Hanuman to Kailasa for a linga. As the auspicious time draws to a close, the sages ask Rama to install the sand linga Sita has made. This account gives Sita a role distinct from the Shiva Purana account, where Rama worships an earthen linga at the shore.'
   }]
 };

@@ -4,6 +4,6 @@
     "pagefind": "^1.6.0"
   },
   "scripts": {
-    "build": "astro build && pagefind --site dist"
+    "build": "node scripts/check-content.mjs && astro build && pagefind --site dist"
   }
 }
