@@ -61,6 +61,12 @@
       "text": "President Rajendra Prasad ceremonially consecrated the rebuilt temple, according to the Press Information Bureau.",
       "source": "Press Information Bureau · Somnath historical account",
       "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158477&id=158477&lang=1&reg=44"
+    },
+    {
+      "date": "11 May · Temple anniversary",
+      "text": "The Shree Somnath Trust calendar lists Somnath Sthapnadin on this date in multiple years.",
+      "source": "Shree Somnath Trust · Festival calendar",
+      "url": "https://somnath.org/festivals"
     }
   ],
   "festivals": [
@@ -71,11 +77,6 @@
     },
     {
       "name": "Kartik Purnima",
-      "source": "Shree Somnath Trust · Festival calendar",
-      "url": "https://somnath.org/festivals"
-    },
-    {
-      "name": "Somnath Sthapnadin",
       "source": "Shree Somnath Trust · Festival calendar",
       "url": "https://somnath.org/festivals"
     }

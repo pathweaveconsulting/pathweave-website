@@ -65,3 +65,7 @@ Checked 52 external URLs. 11 could not be reached. The table records results fro
 | HTTP 503 | <https://uttarakhandtourism.gov.in/assets/media/Tourist-Map-Uttarakhand-UK.pdf> | src/pilot.mjs |
 
 The static HTML audit checked all 16 generated pages for one H1, heading order, named links and English document language. Somnath marks the Sanskrit passages with Devanagari and Latin-script language tags. Measured text and link combinations in the site theme ranged from 6.55:1 to 13.86:1. Runtime screen-reader testing is pending.
+
+## Somnath follow-up checks
+
+The Shree Somnath Trust calendar lists Mahashivratri and Kartik Purnima. The festival list keeps their names without calendar dates. The Trust calendar lists Somnath Sthapnadin on 11 May in multiple years. It is shown in History records as a temple anniversary, separately from the Press Information Bureau's dated 1951 consecration record.
