@@ -24,3 +24,20 @@ Checked against the linked Wisdomlib presentation of the J. L. Shastri translati
 - **Bhimashankar, Vaidyanath and Grishneshwar:** The Wisdomlib Sanskrit transcription of *Avantya Khanda*, *Avantikshetra Mahatmya* 5.1.70, names Vaijanatha in verse 76 and Ghushmeshvara and Bhimashankara in verse 77. This is a Mahakalavana pilgrimage list. No verified parallel found for the specific Jyotirlinga shrines or their origin narratives. [Sanskrit transcription](https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html)
 
 The overlap audit compared episode ranges by source URL across all twelve files. Nageshwar and Kashi had overlaps within a chapter. Bhimashankar’s intersecting numbers refer to separate chapters.
+
+## Cross-check verification
+
+This is an editorial reading of the linked editions and quoted material. Sanskrit and local review are pending.
+
+| Temple / reference | Claim checked | Result | Fix made |
+| --- | --- | --- | --- |
+| Omkareshwar / Reva Khanda | The list of pilgrimage sites extends from Omkara to the ocean. | Verified in the grouped opening verses. | Citation retained. |
+| Nageshwar / Reva Khanda Sanskrit transcription | A Nageshvara linga is named on the Narmada. | Verified as a namesake. | Citation retained. Darukavana and modern identifications stay separate. |
+| Somnath / Prabhasa Kshetra Mahatmya | The Moon installs Somanatha and invites Brahma, who gathers the sacred waters at Brahmakunda. | Verified in the installation and pool narrative. | Citation retained. |
+| Mallikarjuna / Skanda Purana Sanskrit transcription | Mallikarjuna and Bhramarambika are associated with worship at Srisaila for the success of creation. | Verified in the Sanskrit transcription. | Citation retained. Kumara's story stays with the Shiva Purana. |
+| Mahakaleshwar / Avanti Kshetra Mahatmya | Mahakalavana has several names and is praised as a pilgrimage site sacred to Shiva. | Verified in the grouped verses. | Citation retained. Dushana's story stays with the Shiva Purana. |
+| Kedarnath / Bisschop passage quoted by Whitmore | Shiva releases sacred water from his hair at Kedara. | Verified in the quotation. Direct Sanskrit alignment pending verification. | Citation now identifies Whitmore's book as the intermediary. |
+| Kashi Vishwanath / Kashi Khanda | Vishveshvara is associated with liberation, Manikarnika is praised, and the linga emerges on its own. | Verified. The web edition prints an editorial bracket before verse 54 with a repeated 55 label. The emergence claim is in the narrative verse 55. | Range begins at verse 42, where liberation is first mentioned in the checked extract. |
+| Trimbakeshwar / Gautami Mahatmya, Vinayaka and Gautama | Jaya takes the form of a cow, falls after Gautama stops her with grass, and Vinayaka tells Gautama to bring water from Shiva's hair. | Verified. | Reference label now identifies Wisdomlib. |
+| Trimbakeshwar / Gautami Mahatmya, Descent of Gautami | Shiva appears, Gautama requests Shiva's presence wherever the river flows, and Gautama leads Ganga to Brahmagiri. | Verified. | Reference label now identifies Wisdomlib. |
+| Rameshwaram / Setu Mahatmya | Rama sends Hanuman for a linga and the sages ask Rama to install one Sita made from sand. | Verified. | Range ends where the installation account ends, before the following boon. |
