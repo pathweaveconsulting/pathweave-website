@@ -5,22 +5,22 @@ export const contested = {
     wording: 'ḍākinyāṃ bhīmaśaṅkaram',
     places: [
       ['Sahyadri, Maharashtra','The Maharashtra temple is identified as a Jyotirlinga in this parliamentary record.','https://sansad.in/getFile/loksabhaquestions/annex/185/AU159_eEtegl.pdf?source=pqals'],
-      ['Pamohi, Assam','The Assam tradition identifies the area near Guwahati with Dakini.','https://theprint.in/india/bhimashankar-jyotirlinga-located-in-assams-kamrup-himanta/1384444/']
+      ['Pamohi, Assam','The Assam Forest Department records that local devotees revere the site near Pamohi as a Jyotirlinga.','https://forest.assam.gov.in/sites/default/files/swf_utility_folder/departments/pccf_lipl_in_oid_4/menu/information_and_services/kamrup_east_wp_vol-_i.pdf#page=118']
     ]
   },
   vaidyanath: {
     wording: 'paralyāṃ vaidyanāthaṃ ca',
     places: [
-      ['Deoghar, Jharkhand','Baidyanath Dham identifies its shrine with the tradition of Ravana carrying Shiva’s linga.','https://deoghar.nic.in/tourist-place/baba-baidyanath-dham/'],
+      ['Deoghar, Jharkhand','Baidyanath Dham identifies its shrine with the tradition of Ravana carrying Shiva’s linga.','https://tourism.jharkhand.gov.in/how-to-reach/53/3'],
       ['Parli, Maharashtra','The Parli identification reads the place name in this form of the hymn as referring to Parli.','https://nsktu.ac.in/wp-content/uploads/2022/01/M19-Twelve-jyothirlingas-Prof-Korada-subrahmanyam.pdf']
     ]
   },
   nageshwar: {
     wording: 'nāgeśaṃ dārukāvane',
     places: [
-      ['Near Dwarka, Gujarat','This identification associates Darukavana with the Dwarka region.','https://sanatanbodh.in/en/directory/mandir/nageshwar/'],
-      ['Aundha Nagnath, Maharashtra','Aundha has a separate regional identification with Nagesha.','https://sanatanbodh.in/en/directory/mandir/nageshwar/'],
-      ['Jageshwar, Uttarakhand','Another identification connects Darukavana with the deodar forest at Jageshwar.','https://sanatanbodh.in/en/directory/mandir/nageshwar/']
+      ['Near Dwarka, Gujarat','This identification associates Darukavana with the Dwarka region.','https://devbhumidwarka.nic.in/tourist-place/nageshwar-temple/'],
+      ['Aundha Nagnath, Maharashtra','Hingoli district describes Aundha Nagnath as one of the twelve Jyotirlingas.','https://hingoli.nic.in/en/tourist-place/aundha-nagnath/'],
+      ['Jageshwar, Uttarakhand','Uttarakhand Tourism lists Jageshwar among the twelve and describes its deodar setting.','https://uttarakhandtourism.gov.in/assets/media/Tourist-Map-Uttarakhand-UK.pdf#page=2']
     ]
   }
 };
