@@ -4,8 +4,7 @@ export const contested = {
   bhimashankar: {
     wording: 'ḍākinyāṃ bhīmaśaṅkaram',
     places: [
-      ['Sahyadri, Maharashtra','The Maharashtra temple is identified as a Jyotirlinga in this parliamentary record.','https://sansad.in/getFile/loksabhaquestions/annex/185/AU159_eEtegl.pdf?source=pqals'],
-      ['Pamohi, Assam','An Assam government budget appendix lists Bhimeswar Dham Dwadas Jyotirlinga at Pamohi, Gorchuk.','https://gad.assam.gov.in/sites/default/files/public_utility/budget_speech_2019-20_english-1_0.pdf#page=186']
+      ['Sahyadri, Maharashtra','The Maharashtra temple is identified as a Jyotirlinga in this parliamentary record.','https://sansad.in/getFile/loksabhaquestions/annex/185/AU159_eEtegl.pdf?source=pqals']
     ]
   },
   vaidyanath: {

@@ -21,6 +21,7 @@ The [verification report](content/verification-report.md) maps episode claims to
 2. Which Sanskrit edition should be cited, and do numbers or readings differ from the references used here?
 3. Do the Devanagari, IAST and glosses in Somnath accurately preserve the selected readings?
 4. Are variants and place claims attributed with enough precision? Please flag unresolved claims and distinguish textual comments from local or historical evidence.
+5. Should the Assam (Pamohi) identification be included, and on what source?
 
 Use the [review bundle](reviewer-packet/review-bundle.md), [checklist](reviewer-packet/checklist.md) and [sign-off form](reviewer-packet/sign-off-template.md). The owner handles contact and scope. All reviews remain pending.
 

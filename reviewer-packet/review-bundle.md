@@ -36,7 +36,7 @@ This is an editorial reading of the linked editions and quoted material. Sanskri
 | Trimbakeshwar / Gautami Mahatmya, Descent of Gautami | Shiva appears, Gautama requests Shiva's presence wherever the river flows, and Gautama leads Ganga to Brahmagiri. | Verified. | Reference label now identifies Wisdomlib. |
 | Rameshwaram / Setu Mahatmya | Rama sends Hanuman for a linga and the sages ask Rama to install one Sita made from sand. | Verified. | Range ends where the installation account ends, before the following boon. |
 
-The full report records the Somnath wording and transcription audit, the Pamohi source replacement, and link-access findings.
+The full report records the Somnath wording and transcription audit, contested-location sourcing decisions, and link-access findings.
 
 ## Somnath
 

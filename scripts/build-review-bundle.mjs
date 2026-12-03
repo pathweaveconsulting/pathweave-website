@@ -24,7 +24,7 @@ const lines = [
   '',
   ...crossCheckSection.trim().split('\n'),
   '',
-  'The full report records the Somnath wording and transcription audit, the Pamohi source replacement, and link-access findings.',
+  'The full report records the Somnath wording and transcription audit, contested-location sourcing decisions, and link-access findings.',
   ''
 ];
 

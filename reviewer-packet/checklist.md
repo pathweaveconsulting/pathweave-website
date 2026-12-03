@@ -43,6 +43,7 @@ Record the edition and any corrections separately for each temple.
 - [ ] Verse anchors cover each claim and any variant numbering is recorded.
 - [ ] Glosses and transliteration are accurate, or absent and marked not applicable.
 - [ ] The cited editions are suitable and identified clearly.
+- [ ] Should the Assam (Pamohi) identification be included, and on what source?
 
 ## Kashi Vishwanath
 

@@ -48,7 +48,7 @@ The Sanskrit Wikisource transcription, revision 104311, supplies two verses. Its
 
 ## Link and accessibility checks
 
-Checked 52 external URLs. 11 could not be reached. The table records results from this execution environment. A timeout, 403 or 503 leaves reachability pending verification. The Assam working-plan URL returned 404 to the checker, though a web-indexed copy was readable. Check the listed URLs again from a reader network before launch.
+Checked 52 external URLs. 11 could not be reached. The table records results from this execution environment. A timeout, 403 or 503 leaves reachability pending verification. The retired URL is omitted from the tables below. Check the listed URLs again from a reader network before launch.
 
 | Result | URL | Where used |
 | --- | --- | --- |
@@ -60,7 +60,6 @@ Checked 52 external URLs. 11 could not be reached. The table records results fro
 | HTTP 403 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html> | permissions.md, verification-report.md |
 | The operation was aborted due to timeout | <https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=158477&id=158477&lang=1&reg=44> | permissions.md, somnath.md |
 | The operation was aborted due to timeout | <https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226522.html> | bhimashankar.md |
-| HTTP 404 | Retired Assam Forest Department working-plan PDF (`kamrup_east_wp_vol-_i.pdf`) | src/pilot.mjs |
 | HTTP 503 | <https://tourism.jharkhand.gov.in/how-to-reach/53/3> | src/pilot.mjs |
 | HTTP 503 | <https://uttarakhandtourism.gov.in/assets/media/Tourist-Map-Uttarakhand-UK.pdf> | src/pilot.mjs |
 
@@ -92,10 +91,7 @@ Checked 52 external URLs. 1 hard failures and 5 blocked or pending. The checker 
 | blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc741338.html> | Sanskrit passage opened and read in indexed copy. Reader access pending. |
 | blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc790713.html> | Sanskrit passage opened and read in indexed copy. Reader access pending. |
 | blocked or pending | HTTP 403 | 2 | <https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html> | Avanti Sanskrit text opened and read in indexed copy. Reader access pending. |
-| hard failure | HTTP 404 | 2 | Retired Assam Forest Department working-plan PDF (`kamrup_east_wp_vol-_i.pdf`) | Direct hand-open failed. The previously indexed copy does not resolve the live 404. |
 | blocked or pending | HTTP 503 | 1 | <https://tourism.jharkhand.gov.in/how-to-reach/53/3> | Direct hand-open did not return the article. Reader access pending verification. |
 | blocked or pending | HTTP 503 | 1 | <https://uttarakhandtourism.gov.in/assets/media/Tourist-Map-Uttarakhand-UK.pdf> | Direct hand-open returned a page without the cited PDF text. Reader access pending verification. |
 
-### Pamohi replacement
-
-The published Pamohi link now uses the [Assam Government 2019–20 budget speech appendix](https://gad.assam.gov.in/sites/default/files/public_utility/budget_speech_2019-20_english-1_0.pdf#page=186). The Kamrup metropolitan row lists Bhimeswar Dham Dwadas Jyotirlinga at Pamohi, Gorchuk. The PDF opened and its direct browser-style request returned HTTP 200. This supports that Assam records the location under that name. The competing identification and local confirmation stay pending. The retired working-plan link is recorded above as a historical check.
+The Assam identification was removed from the Bhimashankar panel pending a scholarly or textual source. Reviewers should be asked whether to add it.
