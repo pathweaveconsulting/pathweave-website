@@ -21,6 +21,6 @@ Checked against the linked Wisdomlib presentation of the J. L. Shastri translati
 
 - **Omkareshwar:** *Reva Khanda* 230.1–10 starts the river pilgrimage list at Omkara. This is evidence for sacred geography. [Tagare translation](https://www.wisdomlib.org/hinduism/book/the-skanda-purana/d/doc425959.html)
 - **Nageshwar:** *Reva Khanda* 5.3.99.16 explicitly names a Nageshvara on the Narmada. It is recorded as a namesake only. [Sanskrit transcription](https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc790713.html)
-- **Bhimashankar, Vaidyanath and Grishneshwar:** The opened *Avanti Khanda* 5.70.75–76 names Vaijanatha, Ghushmeshvara and Bhimashankara in a pilgrimage list. The verses do not establish a connection to the specific Jyotirlinga shrine or its story. Additional shrine-specific passages remain pending. [Text read](https://eternalraga.com/en/scriptures/puranas/skanda-purana/5/70)
+- **Bhimashankar, Vaidyanath and Grishneshwar:** The Wisdomlib Sanskrit transcription of *Avantya Khanda*, *Avantikshetra Mahatmya* 5.1.70, names Vaijanatha in verse 76 and Ghushmeshvara and Bhimashankara in verse 77. This is a Mahakalavana pilgrimage list. No verified parallel found for the specific Jyotirlinga shrines or their origin narratives. [Sanskrit transcription](https://www.wisdomlib.org/hinduism/book/skanda-purana-sanskrit/d/doc781918.html)
 
 The overlap audit compared episode ranges by source URL across all twelve files. Nageshwar and Kashi had overlaps within a chapter. Bhimashankar’s intersecting numbers refer to separate chapters.
