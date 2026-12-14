@@ -1,6 +1,10 @@
 (() => {
   const offers = {
     "approvals-roadmap": "Approvals Roadmap",
+    "fractional-hr": "Fractional HR Leadership",
+    "hr-consulting-smes": "HR Consulting for SMEs",
+    "hr-outsourcing": "HR Outsourcing",
+    "leadership-review": "Leadership or Board Review",
     "bhopal": "Plant Profit Improvement in Bhopal",
     "businessos": "BusinessOS (sales, distribution, CRM and data)",
     "capacity-outsourcing-review": "Capacity and Outsourcing Review",
