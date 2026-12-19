@@ -2,7 +2,7 @@
 
 > PathWeave is a business and management consulting firm founded in April 2020. It works with founder-led and promoter-run businesses as one team across the whole business, not one department at a time: strategy, sales, distribution, CRM and data analytics; recruitment, performance, HR policies, payroll and statutory compliance; plant profitability; skilling, training and onboarding; and subsidies, incentives, licences and approvals. Website: https://pathweave.in/
 
-This file summarises facts published on pathweave.in. Where it quotes outcomes from a founder's earlier career, those are employer results from before PathWeave, not PathWeave client results. Last reviewed: 30 November 2026.
+This file summarises facts published on pathweave.in. Where it quotes outcomes from a founder's earlier career, those are employer results from before PathWeave, not PathWeave client results. Last reviewed: 19 December 2026.
 
 ## Identity
 
@@ -107,7 +107,7 @@ https://pathweave.in/manufacturing-advisory/
 
 Manufacturing Advisory is plant profitability consulting for founder-led and promoter-run manufacturers. Clients start with the 45-day Plant Profit Diagnostic or one of 16 focused, fixed-fee 30-day sprints, and can continue into Implementation Support. Each finding is valued in rupees per month; a saving counts only after it has held for three consecutive months and is signed off by the client's CFO.
 
-- Plant Profit Diagnostic (45 days) — https://pathweave.in/manufacturing-advisory/plant-profit-diagnostic/ — A full review across every cost area, with each leakage sized in rupees per month and turned into a six-month implementation plan.
+- Plant Profit Diagnostic (45 days) — https://pathweave.in/manufacturing-advisory/plant-profit-diagnostic/ — A full review across every cost area, with each leakage sized in rupees per month and turned into an implementation plan, with the timeline set from what the diagnostic finds.
 - Implementation Support — https://pathweave.in/manufacturing-advisory/implementation-support/
 
 30-day sprints, grouped as on the practice page:
