@@ -1,6 +1,6 @@
 # PathWeave
 
-> PathWeave is a business and management consulting firm (founded April 2020) that works with founder-led and promoter-run businesses as one team for the whole business, not one department at a time: strategy, sales, CRM and data; HR, payroll and statutory compliance; plant profitability; skilling and onboarding; and subsidies, incentives, licences and approvals. Brand line: Strategy. Transformation. Growth. PathWeave has offices in Hyderabad (its base), Nagpur and Bhopal, supports Indore and Delhi NCR remotely, and serves clients across India.
+> PathWeave is a business and management consulting firm (founded April 2020) that works with founder-led and promoter-run businesses as one team for the whole business, not one department at a time: strategy, sales, CRM and data; HR, payroll and statutory compliance; plant profitability; skilling and onboarding; and subsidies, incentives, licences and approvals. Brand line: Strategy. Transformation. Growth. PathWeave has offices in Hyderabad (its base), Nagpur and Bhopal, supports Indore remotely, and serves clients across India.
 
 PathWeave works through five practices — BusinessOS, PeopleOS, Manufacturing Advisory, Skill HubOS and Government Advisory — connected by the PW-3 Sutra framework (People, Process and Technology designed together). Engagements follow Diagnose, Design, Implement, Enable, Measure, and usually start with one problem at a fixed price agreed upfront. Contact: growth@pathweave.in, +91 77008 83315.
 
@@ -104,7 +104,6 @@ PathWeave works through five practices — BusinessOS, PeopleOS, Manufacturing A
 - [Indirect Spend and Freight Review](https://pathweave.in/manufacturing-advisory/indirect-spend-freight-review/)
 - [Implementation Support: Turning Findings into P&L Savings](https://pathweave.in/manufacturing-advisory/implementation-support/)
 - [Plant Profit Improvement for Manufacturers in Hyderabad](https://pathweave.in/manufacturing-advisory/hyderabad/)
-- [Plant Profit Improvement for Manufacturers in Delhi NCR](https://pathweave.in/manufacturing-advisory/delhi-ncr/)
 - [Plant Profit Improvement for Manufacturers in Nagpur](https://pathweave.in/manufacturing-advisory/nagpur/)
 - [Plant Profit Improvement for Manufacturers in Bhopal](https://pathweave.in/manufacturing-advisory/bhopal/)
 - [Plant Profit Improvement for Manufacturers in Indore](https://pathweave.in/manufacturing-advisory/indore/)

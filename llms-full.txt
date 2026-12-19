@@ -14,7 +14,7 @@ This file summarises facts published on pathweave.in. Where it quotes outcomes f
 - Email: growth@pathweave.in
 - Phone / WhatsApp: +91 77008 83315
 - LinkedIn: https://www.linkedin.com/company/pathweave-consulting
-- Offices: Hyderabad (base and primary market, including Secunderabad), Nagpur and Bhopal. Indore and Delhi NCR are supported remotely, and PathWeave serves clients across India.
+- Offices: Hyderabad (base and primary market, including Secunderabad), Nagpur and Bhopal. Indore is supported remotely, and PathWeave serves clients across India.
 
 ## Positioning
 
@@ -125,7 +125,7 @@ Newer focused reviews:
 - Plant MIS and Daily Production Dashboard — A focused review to build one plant MIS covering output, OEE, rejection, manpower and material by shift and line, with a daily review rhythm on tools the plant already has.
 - Production Planning and On-Time Delivery Review — A focused review on schedule adherence, PPC discipline, material and capacity readiness before plan release, and on-time-in-full delivery.
 
-Regional pages: Hyderabad — https://pathweave.in/manufacturing-advisory/hyderabad/ ; Delhi NCR — https://pathweave.in/manufacturing-advisory/delhi-ncr/ ; Nagpur — https://pathweave.in/manufacturing-advisory/nagpur/ ; Bhopal — https://pathweave.in/manufacturing-advisory/bhopal/ ; Indore — https://pathweave.in/manufacturing-advisory/indore/
+Regional pages: Hyderabad — https://pathweave.in/manufacturing-advisory/hyderabad/ ; Nagpur — https://pathweave.in/manufacturing-advisory/nagpur/ ; Bhopal — https://pathweave.in/manufacturing-advisory/bhopal/ ; Indore — https://pathweave.in/manufacturing-advisory/indore/
 
 ## Skill HubOS — Skilling, Employability, Training and Onboarding
 https://pathweave.in/skillhubos/
@@ -192,7 +192,7 @@ https://pathweave.in/insights/
 
 ## Locations
 
-PathWeave's base and primary market is Hyderabad and Secunderabad, with local offices in Nagpur and Bhopal. Indore and Delhi NCR are supported remotely, and PathWeave serves clients across India.
+PathWeave's base and primary market is Hyderabad and Secunderabad, with local offices in Nagpur and Bhopal. Indore is supported remotely, and PathWeave serves clients across India.
 
 - Hyderabad & Secunderabad — https://pathweave.in/locations/hyderabad/
 - Nagpur — https://pathweave.in/locations/nagpur/

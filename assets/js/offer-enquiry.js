@@ -10,7 +10,6 @@
     "capacity-outsourcing-review": "Capacity and Outsourcing Review",
     "commercial-excellence": "Commercial Excellence (pricing, discounts and margin)",
     "crm-revenue-operations": "CRM, Sales Operations and RevOps",
-    "delhi-ncr": "Plant Profit Improvement in Delhi NCR",
     "distributor-health-review": "Distributor Health Review",
     "energy-utilities-audit": "Energy and Utilities Cost Review",
     "group-transfer-pricing-review": "Inter-Plant Transfer Pricing and Margin Review",
