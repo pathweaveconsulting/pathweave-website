@@ -84,17 +84,17 @@ PathWeave works through five practices — BusinessOS, PeopleOS, Manufacturing A
 
 ## Manufacturing Advisory
 
-- [Manufacturing Advisory: Plant Profit for Manufacturers](https://pathweave.in/manufacturing-advisory/): Plant EBITDA, Manpower, Productivity (OEE), Quality and Material Costs; a 45-day diagnostic or one of 16 focused 30-day sprints
+- [Manufacturing Advisory: Plant Profit for Manufacturers](https://pathweave.in/manufacturing-advisory/): Plant EBITDA, Manpower, Productivity (OEE), Quality and Material Costs; a 45-day diagnostic or one of 16 focused reviews
 - [Plant Profit Diagnostic: Find Your Plant's Savings in 45 Days](https://pathweave.in/manufacturing-advisory/plant-profit-diagnostic/)
-- [Material Cost Leakage Scan: BOM vs Actual in 30 Days](https://pathweave.in/manufacturing-advisory/material-cost-leakage-scan/)
+- [Material Cost Leakage Scan: BOM vs Actual](https://pathweave.in/manufacturing-advisory/material-cost-leakage-scan/)
 - [Purchase Price Health Check](https://pathweave.in/manufacturing-advisory/purchase-price-health-check/)
-- [Scrap and Yield Recovery Sprint](https://pathweave.in/manufacturing-advisory/scrap-yield-recovery/)
+- [Scrap and Yield Recovery Review](https://pathweave.in/manufacturing-advisory/scrap-yield-recovery/)
 - [Manpower Productivity Study](https://pathweave.in/manufacturing-advisory/manpower-productivity-study/)
-- [Maintenance, Spares and OEE Sprint](https://pathweave.in/manufacturing-advisory/maintenance-spares-oee/)
+- [Maintenance, Spares and OEE Review](https://pathweave.in/manufacturing-advisory/maintenance-spares-oee/)
 - [Capacity and Outsourcing Review](https://pathweave.in/manufacturing-advisory/capacity-outsourcing-review/)
 - [Shopfloor SOPs, Standard Work and Training Manuals](https://pathweave.in/manufacturing-advisory/sops-standard-work-training/): SOPs written from observation at the line, standard work and operator training
-- [Rejection and Quality Cost Sprint](https://pathweave.in/manufacturing-advisory/rejection-quality-cost-sprint/)
-- [Production Planning and On-Time Delivery Sprint](https://pathweave.in/manufacturing-advisory/production-planning-delivery/): Schedule adherence, PPC discipline, material and capacity readiness, and on-time-in-full delivery
+- [Rejection and Quality Cost Review](https://pathweave.in/manufacturing-advisory/rejection-quality-cost-sprint/)
+- [Production Planning and On-Time Delivery Review](https://pathweave.in/manufacturing-advisory/production-planning-delivery/): Schedule adherence, PPC discipline, material and capacity readiness, and on-time-in-full delivery
 - [Plant MIS and Daily Production Dashboard](https://pathweave.in/manufacturing-advisory/plant-mis-production-dashboard/): One plant MIS for output, OEE, rejection, manpower and material by shift and line
 - [Price Recovery and Product Margin Review](https://pathweave.in/manufacturing-advisory/price-recovery-product-margin-review/)
 - [Incentives and Recoveries Review](https://pathweave.in/manufacturing-advisory/incentives-recoveries-review/)

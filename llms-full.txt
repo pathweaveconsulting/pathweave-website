@@ -105,25 +105,25 @@ Workforce planning, organisation and role architecture, global-local HR ownershi
 ## Manufacturing Advisory — Plant EBITDA, Manpower, Productivity (OEE), Quality and Material Costs
 https://pathweave.in/manufacturing-advisory/
 
-Manufacturing Advisory is plant profitability consulting for founder-led and promoter-run manufacturers. Clients start with the 45-day Plant Profit Diagnostic or one of 16 focused, fixed-fee 30-day sprints, and can continue into Implementation Support. Each finding is valued in rupees per month; a saving counts only after it has held for three consecutive months and is signed off by the client's CFO.
+Manufacturing Advisory is plant profitability consulting for founder-led and promoter-run manufacturers. Clients start with the 45-day Plant Profit Diagnostic or one of 16 focused, fixed-fee reviews, and can continue into Implementation Support, with timelines set from the findings. Each finding is valued in rupees per month; a saving counts only after it has held for three consecutive months and is signed off by the client's owner or CFO.
 
 - Plant Profit Diagnostic (45 days) — https://pathweave.in/manufacturing-advisory/plant-profit-diagnostic/ — A full review across every cost area, with each leakage sized in rupees per month and turned into an implementation plan, with the timeline set from what the diagnostic finds.
 - Implementation Support — https://pathweave.in/manufacturing-advisory/implementation-support/
 
-30-day sprints, grouped as on the practice page:
-- Material: Material Cost Leakage Scan — https://pathweave.in/manufacturing-advisory/material-cost-leakage-scan/ ; Purchase Price Health Check — https://pathweave.in/manufacturing-advisory/purchase-price-health-check/ ; Scrap and Yield Recovery Sprint — https://pathweave.in/manufacturing-advisory/scrap-yield-recovery/
+Focused reviews, grouped as on the practice page:
+- Material: Material Cost Leakage Scan — https://pathweave.in/manufacturing-advisory/material-cost-leakage-scan/ ; Purchase Price Health Check — https://pathweave.in/manufacturing-advisory/purchase-price-health-check/ ; Scrap and Yield Recovery Review — https://pathweave.in/manufacturing-advisory/scrap-yield-recovery/
 - Manpower: Manpower Productivity Study — https://pathweave.in/manufacturing-advisory/manpower-productivity-study/
-- Productivity and Maintenance: Maintenance, Spares and OEE Sprint — https://pathweave.in/manufacturing-advisory/maintenance-spares-oee/ ; Capacity and Outsourcing Review — https://pathweave.in/manufacturing-advisory/capacity-outsourcing-review/ ; Shopfloor SOPs, Standard Work and Training Manuals — https://pathweave.in/manufacturing-advisory/sops-standard-work-training/
-- Quality: Rejection and Quality Cost Sprint — https://pathweave.in/manufacturing-advisory/rejection-quality-cost-sprint/
-- Planning and Delivery: Production Planning and On-Time Delivery Sprint — https://pathweave.in/manufacturing-advisory/production-planning-delivery/
+- Productivity and Maintenance: Maintenance, Spares and OEE Review — https://pathweave.in/manufacturing-advisory/maintenance-spares-oee/ ; Capacity and Outsourcing Review — https://pathweave.in/manufacturing-advisory/capacity-outsourcing-review/ ; Shopfloor SOPs, Standard Work and Training Manuals — https://pathweave.in/manufacturing-advisory/sops-standard-work-training/
+- Quality: Rejection and Quality Cost Review — https://pathweave.in/manufacturing-advisory/rejection-quality-cost-sprint/
+- Planning and Delivery: Production Planning and On-Time Delivery Review — https://pathweave.in/manufacturing-advisory/production-planning-delivery/
 - Plant Data: Plant MIS and Daily Production Dashboard — https://pathweave.in/manufacturing-advisory/plant-mis-production-dashboard/
 - Commercial and Cash: Price Recovery and Product Margin Review — https://pathweave.in/manufacturing-advisory/price-recovery-product-margin-review/ ; Incentives and Recoveries Review — https://pathweave.in/manufacturing-advisory/incentives-recoveries-review/ ; Inventory and Working Capital Scan — https://pathweave.in/manufacturing-advisory/inventory-working-capital-scan/ ; Group Transfer Pricing Review — https://pathweave.in/manufacturing-advisory/group-transfer-pricing-review/
 - Utilities and Overheads: Energy and Utilities Audit — https://pathweave.in/manufacturing-advisory/energy-utilities-audit/ ; Indirect Spend and Freight Review — https://pathweave.in/manufacturing-advisory/indirect-spend-freight-review/
 
-Newer sprints:
-- Shopfloor SOPs, Standard Work and Training Manuals — A 30-day sprint that writes shopfloor SOPs from observation at the line, sets standard work and trains operators so the SOPs are followed on every shift.
-- Plant MIS and Daily Production Dashboard — A 30-day sprint to build one plant MIS covering output, OEE, rejection, manpower and material by shift and line, with a daily review rhythm on tools the plant already has.
-- Production Planning and On-Time Delivery Sprint — A 30-day sprint on schedule adherence, PPC discipline, material and capacity readiness before plan release, and on-time-in-full delivery.
+Newer focused reviews:
+- Shopfloor SOPs, Standard Work and Training Manuals — A focused review that writes shopfloor SOPs from observation at the line, sets standard work and trains operators so the SOPs are followed on every shift.
+- Plant MIS and Daily Production Dashboard — A focused review to build one plant MIS covering output, OEE, rejection, manpower and material by shift and line, with a daily review rhythm on tools the plant already has.
+- Production Planning and On-Time Delivery Review — A focused review on schedule adherence, PPC discipline, material and capacity readiness before plan release, and on-time-in-full delivery.
 
 Regional pages: Hyderabad — https://pathweave.in/manufacturing-advisory/hyderabad/ ; Delhi NCR — https://pathweave.in/manufacturing-advisory/delhi-ncr/ ; Nagpur — https://pathweave.in/manufacturing-advisory/nagpur/ ; Bhopal — https://pathweave.in/manufacturing-advisory/bhopal/ ; Indore — https://pathweave.in/manufacturing-advisory/indore/
 
@@ -152,7 +152,7 @@ Government Advisory helps founder-led businesses claim the central and state sub
 - Training Needs and Onboarding Check — https://pathweave.in/skillhubos/#check — A fixed-scope review of how people join the business and how they are trained.
 - Free readiness assessment — https://pathweave.in/diagnostic/ — 15 questions, about 5 minutes, indicative scores across People, Process and Technology; responses are calculated in the browser.
 
-PathWeave does not publish fees. Each review, programme or sprint has a fixed price agreed upfront after a short conversation about scope.
+PathWeave does not publish fees. Each review or programme has a fixed price agreed upfront after a short conversation about scope.
 
 ## Founders
 
