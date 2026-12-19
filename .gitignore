@@ -1,2 +1,5 @@
 .wrangler/
 node_modules/
+_seo-briefs/
+.playwright-mcp/
+Claude outputs/
