@@ -1,5 +1,6 @@
 (() => {
   const offers = {
+    "growth-readiness": "Growth Readiness Assessment (paid, fixed fee)",
     "approvals-roadmap": "Approvals Roadmap",
     "fractional-hr": "Fractional HR Leadership",
     "hr-consulting-smes": "HR Consulting for SMEs",

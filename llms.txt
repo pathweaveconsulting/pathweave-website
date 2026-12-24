@@ -57,7 +57,7 @@ PathWeave works through five practices — BusinessOS, PeopleOS, Manufacturing A
 - [Sales & CRM Health Check](https://pathweave.in/businessos/sales-crm-health-check/): Small fixed-price review of one sales, CRM, distributor or city-expansion question
 - [Statutory Compliance Audit](https://pathweave.in/peopleos/payroll-statutory-compliance/#compliance-audit): Fixed-scope check of statutory compliance for an agreed period, with gaps ranked by risk
 - [Training Needs and Onboarding Check](https://pathweave.in/skillhubos/#check): Fixed-scope review of how people join the business and how they are trained
-- [Readiness assessment](https://pathweave.in/diagnostic/): Free 15-question self-assessment across People, Process and Technology
+- [Growth readiness assessment](https://pathweave.in/diagnostic/) — A paid review of one growth constraint across people, processes and technology. Agree a fixed fee upfront and receive a 90-day action plan.
 
 ## Founders
 
