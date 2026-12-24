@@ -711,6 +711,15 @@
         .assessment-button--primary:hover { background: var(--cobalt-hover); }
         .result-track span { background: var(--cobalt); }
         .assessment-panel, .assessment-aside, .result-panel { border-radius: 20px; }
+    .dimension-result.plan-focus { outline: 2px solid var(--cobalt); outline-offset: -2px; border-radius: 12px; }
+        #basis, #focus-label { margin: 14px 0; }
+        #focus-choice { max-width:100%; padding:8px; font:inherit; background:white; color:var(--ink-deep); border:1px solid #7b8a9a; border-radius:6px; }
+        @media print {
+            #focus-label, .result-next {display:none!important}
+            #assessment-results .result-body, #assessment-results .result-hero {padding:12px}
+            #assessment-results .priorities li {break-inside:avoid}
+            .result-track {print-color-adjust:exact}
+        }
     </style>
 <!-- pw:head -->
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -975,7 +984,7 @@
                     <ul class="pillar-list">
                         <li><strong>Overall readiness score</strong><span>A current-state indication of how prepared your operating foundation is for growth.</span></li>
                         <li><strong>Three dimension scores</strong><span>A clear view across People, Process and Technology.</span></li>
-                        <li><strong>Priorities for action</strong><span>Practical starting points based on the areas with the greatest opportunity.</span></li>
+                        <li><strong>Priorities for action</strong><span>A 30, 60 and 90-day plan based on your lowest ratings.</span></li>
                     </ul>
                     <p class="privacy-note">Your responses are calculated in this browser. They are not saved, and they are not sent to PathWeave or included in website analytics. <a href="/privacy/#assessment">Privacy Policy</a></p>
                 </aside>
@@ -1011,7 +1020,9 @@
                     </div>
 
                     <div class="priorities">
-                        <h3>Your practical priorities</h3>
+                        <h3 id="plan-heading">Your 90-day plan</h3>
+                        <p id="basis"></p>
+                        <label id="focus-label">Choose a focus <select id="focus-choice"></select></label>
                         <ol id="priority-list"></ol>
                     </div>
 
@@ -1088,11 +1099,55 @@
                 technology: ["q11", "q12", "q13", "q14", "q15"]
             };
 
-            const priorities = {
-                people: "Clarify decision rights, role outcomes and manager accountability; then strengthen the people processes that reinforce them.",
-                process: "Select the three workflows most critical to growth, define their owners and hand-offs, and review a focused set of operating measures.",
-                technology: "Identify the decisions that need better data, improve adoption of core systems, and prioritise automation against measurable business needs."
-            };
+            // One plan for each question in form order.
+            const plans = [
+                ["Decision ownership","Log ten routine approvals that reach the founder.","Delegate one category with a spending limit and an escalation rule.","Compare founder referrals and reversals across the next ten decisions."],
+                ["Manager accountability","Ask each manager to name one outcome they own and its current value.","Agree a target and review exceptions weekly.","Check how many missed targets led to a completed corrective action."],
+                ["HR consistency","Compare the last five onboarding files for missing steps.","Pilot one checklist with named owners and due dates.","Compare missed steps across the next five hires."],
+                ["Knowledge sharing","Identify accounts that rely on one person for all customer history.","Assign a backup and record recent commitments in a shared log.","Ask the backup to handle a review and record any missing information."],
+                ["Leadership capacity","Track decisions delayed by a leader’s workload for two weeks.","Give a deputy authority over one recurring decision.","Compare decision times and escalations with the first two weeks."],
+                ["Sales forecasting","Compare last month’s forecast with bookings and list slipped deals.","Require a buyer-confirmed next step for committed deals.","Compare forecast gaps over two more cycles and review missed orders."],
+                ["Repeatable work","Observe two people carrying out the same recurring task.","Document a common sequence and pilot it with a new operator.","Compare errors and completion times with the original runs."],
+                ["Team handovers","Trace five late jobs to the point where work changed hands.","Agree what the receiving team needs, who sends it and by when.","Check the next five handovers for delays and returned work."],
+                ["Operating reviews","List the metrics that triggered decisions in the last four meetings.","Assign an action threshold and owner to each essential metric.","Count threshold breaches still awaiting a decision after a week."],
+                ["Follow-through","Review ten leadership decisions for missing owners or due dates.","Keep a weekly log with an owner and deadline for every decision.","Compare overdue actions with the first review."],
+                ["System reliability","Reconcile ten live orders against the system of record.","Assign an owner to correct the most frequent mismatch at source.","Repeat the check on ten new orders and compare discrepancies."],
+                ["System adoption","Sample ten records for missing fields and duplicate updates.","Remove one duplicate entry step and train the team on the agreed workflow.","Compare completeness and duplicate entries on ten fresh records."],
+                ["Automation","Measure effort and errors on one repetitive, rules-based task.","Test automation on a small batch alongside manual checks.","Compare time saved after corrections and review exception rates before expanding."],
+                ["Decision data","Time how long it takes to reconcile figures for a weekly review.","Agree one definition, data owner and refresh time for a disputed metric.","Compare preparation time and unresolved discrepancies over four reviews."],
+                ["Technology spending","Map each proposed tool to a decision, owner and measurable outcome.","Pilot one change with a baseline and a stop criterion.","Compare benefits against total cost before committing further spend."]
+            ];
+
+            function renderPlan() {
+                const ratings = plans.map((_, i) => Number(form.elements["q" + (i + 1)].value));
+                const low = Math.min(...ratings);
+                const tied = ratings.map((v, i) => i).filter(i => ratings[i] === low);
+                const select = document.getElementById("focus-choice");
+                select.replaceChildren(...tied.map(i => new Option(plans[i][0], i)));
+                document.getElementById("focus-label").hidden = tied.length === 1;
+                const dim = i => Object.keys(questionGroups).find(key => questionGroups[key].includes("q" + (i + 1)));
+                function show() {
+                    const index = Number(select.value);
+                    const [topic, ...steps] = plans[index];
+                    const area = dim(index);
+                    document.querySelectorAll(".dimension-result").forEach(el => el.classList.remove("plan-focus"));
+                    document.getElementById(area + "-bar").closest(".dimension-result").classList.add("plan-focus");
+                    document.getElementById("plan-heading").textContent =
+                        (low >= 4 ? "Strength to test" : "Potential constraint") + " · " + topic;
+                    document.getElementById("basis").textContent =
+                        "Your rating for question " + (index + 1) + " (" + area + ") was " + low + "/5. " +
+                        (low >= 4 ? "All ratings are strong. Use this plan to check whether they hold as work grows." :
+                        "Check this low rating against actual work before deciding what to change.") +
+                        (tied.length > 1 ? " Several ratings tie for lowest. Choose the one with the greatest business impact." : "");
+                    document.getElementById("priority-list").replaceChildren(...steps.map((step, i) => {
+                        const item = document.createElement("li");
+                        item.textContent = "By day " + (i + 1) * 30 + " — " + step;
+                        return item;
+                    }));
+                }
+                select.onchange = show;
+                show();
+            }
 
             const stages = [
                 {
@@ -1144,16 +1199,14 @@
 
                 Object.entries(scores).forEach(([dimension, score]) => updateDimension(dimension, score));
 
-                const orderedDimensions = Object.entries(scores).sort((a, b) => a[1] - b[1]);
-                const priorityList = document.getElementById("priority-list");
-                priorityList.innerHTML = orderedDimensions
-                    .map(([dimension]) => `<li>${priorities[dimension]}</li>`)
-                    .join("");
+                renderPlan();
 
                 resultPanel.hidden = false;
                 resultPanel.focus({ preventScroll: true });
                 resultPanel.scrollIntoView({ behavior: "smooth", block: "start" });
             });
+
+            form.addEventListener("change", () => { resultPanel.hidden = true; });
 
             form.addEventListener("reset", () => {
                 resultPanel.hidden = true;
